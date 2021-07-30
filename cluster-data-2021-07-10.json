@@ -1,0 +1,164 @@
+[
+  {
+    "PROVINCE_TH":"ปทุมธานี",
+    "PROVINCE_EN":"Pathum Thani",
+    "DISTRICT_TH":"คลองหลวง",
+    "PlaceOfOutbreak":"ตลาดไท",
+    "StartDate":"2021-06-14",
+    "NewCases":"543",
+    "Total":"2,112"
+  },
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"กระทุ่มแบน",
+    "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
+    "StartDate":"2021-07-4",
+    "NewCases":"146",
+    "Total":"388"
+  },
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"เมืองสมุทรสาคร",
+    "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง",
+    "StartDate":"2021-07-4",
+    "NewCases":"10",
+    "Total":"28"
+  },
+  {
+    "PROVINCE_TH":"นนทบุรี",
+    "PROVINCE_EN":"Nonthaburi",
+    "DISTRICT_TH":"ไทรน้อย",
+    "PlaceOfOutbreak":"บริษัทผลิตเทียน",
+    "StartDate":"2021-07-3",
+    "NewCases":"17",
+    "Total":"45"
+  },
+  {
+    "PROVINCE_TH":"สงขลา",
+    "PROVINCE_EN":"Songkhla",
+    "DISTRICT_TH":"หาดใหญ่",
+    "PlaceOfOutbreak":"โรงงานถุงมือยาง",
+    "StartDate":"2021-05-14",
+    "NewCases":"9",
+    "Total":"105"
+  },
+  {
+    "PROVINCE_TH":"สงขลา",
+    "PROVINCE_EN":"Songkhla",
+    "DISTRICT_TH":"7 อ าเภอ",
+    "PlaceOfOutbreak":"โรงงานอาหารทะเลกระป๋อง",
+    "StartDate":"2021-06-21",
+    "NewCases":"13",
+    "Total":"1,065"
+  },
+  {
+    "PROVINCE_TH":"ลพบุรี",
+    "PROVINCE_EN":"Lop Buri",
+    "DISTRICT_TH":"พัฒนานิคม",
+    "PlaceOfOutbreak":"โรงงานแปรรูปเนื้อสัตว์",
+    "StartDate":"2021-06-28",
+    "NewCases":"215",
+    "Total":"632"
+  },
+  {
+    "PROVINCE_TH":"สระบุรี",
+    "PROVINCE_EN":"Saraburi",
+    "DISTRICT_TH":"เมืองสระบุรี",
+    "PlaceOfOutbreak":"ตลาดล้ง",
+    "StartDate":"2021-06-27",
+    "NewCases":"12",
+    "Total":"51"
+  },
+  {
+    "PROVINCE_TH":"สระบุรี",
+    "PROVINCE_EN":"Saraburi",
+    "DISTRICT_TH":"หนองแค",
+    "PlaceOfOutbreak":"บริษัทผลิตชิ้นส่วนคอมพิวเตอร์",
+    "StartDate":"2021-06-27",
+    "NewCases":"29",
+    "Total":"462"
+  },
+  {
+    "PROVINCE_TH":"พระนครศรีอยุธยา",
+    "PROVINCE_EN":"Phra Nakhon Si Ayutthaya",
+    "DISTRICT_TH":"บางปะอิน",
+    "PlaceOfOutbreak":"บริษัทผลิตน้ าประปา",
+    "StartDate":"2021-07-9",
+    "NewCases":"9",
+    "Total":"9"
+  },
+  {
+    "PROVINCE_TH":"12 จังหวัด",
+    "PROVINCE_EN":null,
+    "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต\nนราธิวาส สงขลา สตูล กระบี่\nพัทลุง พังงา สุราษฎร์ธานี\nนครศรีธรรมราช ตรัง",
+    "PlaceOfOutbreak":"มัรกัส ดะวะห์ โรงเรียนปอเนาะ",
+    "StartDate":"2021-06-4",
+    "NewCases":"13",
+    "Total":"1,002"
+  },
+  {
+    "PROVINCE_TH":"นครปฐม",
+    "PROVINCE_EN":"Nakhon Pathom",
+    "DISTRICT_TH":"สามพราน",
+    "PlaceOfOutbreak":"ตลาดสมภพ",
+    "StartDate":"2021-07-9",
+    "NewCases":"31",
+    "Total":"31"
+  },
+  {
+    "PROVINCE_TH":"นครปฐม",
+    "PROVINCE_EN":"Nakhon Pathom",
+    "DISTRICT_TH":"นครชัยศรี",
+    "PlaceOfOutbreak":"โรงงานพลาสติก",
+    "StartDate":"2021-07-9",
+    "NewCases":"28",
+    "Total":"28"
+  },
+  {
+    "PROVINCE_TH":"ขอนแก่น",
+    "PROVINCE_EN":"Khon Kaen",
+    "DISTRICT_TH":"สีชมพู",
+    "PlaceOfOutbreak":"ศูนย์พัฒนาเด็ก",
+    "StartDate":"2021-07-1",
+    "NewCases":"21",
+    "Total":"84"
+  },
+  {
+    "PROVINCE_TH":"ลำปาง",
+    "PROVINCE_EN":"Lampang",
+    "DISTRICT_TH":"เมืองล าปาง",
+    "PlaceOfOutbreak":"โรงเรียนศึกษาสงเคราะห์",
+    "StartDate":"2021-07-8",
+    "NewCases":"28",
+    "Total":"64"
+  },
+  {
+    "PROVINCE_TH":"ราชบุรี",
+    "PROVINCE_EN":"Ratchaburi",
+    "DISTRICT_TH":"บ้านโป่ง",
+    "PlaceOfOutbreak":"บริษัทอุปกรณ์อิเลคทรอนิกส์",
+    "StartDate":"2021-07-9",
+    "NewCases":"10",
+    "Total":"10"
+  },
+  {
+    "PROVINCE_TH":"ประจวบคีรีขันธ์",
+    "PROVINCE_EN":"Prachuap Khiri Khan",
+    "DISTRICT_TH":"หัวหิน",
+    "PlaceOfOutbreak":"โรงงานสับปะรด",
+    "StartDate":"2021-05-17",
+    "NewCases":"11",
+    "Total":"1,229"
+  },
+  {
+    "PROVINCE_TH":"กระบี่",
+    "PROVINCE_EN":"Krabi",
+    "DISTRICT_TH":"คลองท่อม",
+    "PlaceOfOutbreak":"โรงเรียน",
+    "StartDate":"2021-07-3",
+    "NewCases":"14",
+    "Total":"237"
+  }
+]

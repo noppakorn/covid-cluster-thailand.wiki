@@ -1,0 +1,110 @@
+[
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"กระทุ่มแบน",
+    "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
+    "StartDate":"2021-07-4",
+    "NewCases":"146",
+    "Total":"199"
+  },
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"เมืองสมุทรสาคร",
+    "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง",
+    "StartDate":"2021-07-4",
+    "NewCases":"9",
+    "Total":"44"
+  },
+  {
+    "PROVINCE_TH":"ชลบุรี",
+    "PROVINCE_EN":"Chon Buri",
+    "DISTRICT_TH":"บางละมุง",
+    "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
+    "StartDate":"2021-07-5",
+    "NewCases":"17",
+    "Total":"48"
+  },
+  {
+    "PROVINCE_TH":"ปทุมธานี",
+    "PROVINCE_EN":"Pathum Thani",
+    "DISTRICT_TH":"คลองหลวง",
+    "PlaceOfOutbreak":"ตลาดไท",
+    "StartDate":"2021-06-14",
+    "NewCases":"25",
+    "Total":"1,747"
+  },
+  {
+    "PROVINCE_TH":"สงขลา",
+    "PROVINCE_EN":"Songkhla",
+    "DISTRICT_TH":"7 อ าเภอ",
+    "PlaceOfOutbreak":"โรงงานอาหารทะเลกระป๋อง",
+    "StartDate":"2021-06-21",
+    "NewCases":"7",
+    "Total":"1,041"
+  },
+  {
+    "PROVINCE_TH":"ปัตตานี",
+    "PROVINCE_EN":"Pattani",
+    "DISTRICT_TH":"เมืองปัตตานี",
+    "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง",
+    "StartDate":"2021-06-19",
+    "NewCases":"15",
+    "Total":"178"
+  },
+  {
+    "PROVINCE_TH":"ประจวบคีรีขันธ์",
+    "PROVINCE_EN":"Prachuap Khiri Khan",
+    "DISTRICT_TH":"หัวหิน",
+    "PlaceOfOutbreak":"โรงงานสับปะรด",
+    "StartDate":"2021-05-17",
+    "NewCases":"122",
+    "Total":"1,145"
+  },
+  {
+    "PROVINCE_TH":"12 จังหวัด",
+    "PROVINCE_EN":null,
+    "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต นราธิวาส \nสงขลา สตูล กระบี่ พัทลุง พังงา\nสุราษฎร์ธานี นครศรีธรรมราช ตรัง",
+    "PlaceOfOutbreak":"มัรกัส ดะวะห์\nโรงเรียนปอเนาะ",
+    "StartDate":"2021-06-4",
+    "NewCases":"10",
+    "Total":"969"
+  },
+  {
+    "PROVINCE_TH":"เพชรบุรี",
+    "PROVINCE_EN":"Phetchaburi",
+    "DISTRICT_TH":"เขาย้อย",
+    "PlaceOfOutbreak":"บริษัทชิ้นส่วนยานยนต์",
+    "StartDate":"2021-07-7",
+    "NewCases":"15",
+    "Total":"15"
+  },
+  {
+    "PROVINCE_TH":"กระบี่",
+    "PROVINCE_EN":"Krabi",
+    "DISTRICT_TH":"คลองท่อม",
+    "PlaceOfOutbreak":"โรงเรียน",
+    "StartDate":"2021-07-3",
+    "NewCases":"86",
+    "Total":"191"
+  },
+  {
+    "PROVINCE_TH":"ลพบุรี",
+    "PROVINCE_EN":"Lop Buri",
+    "DISTRICT_TH":"พัฒนานิคม",
+    "PlaceOfOutbreak":"โรงงานแปรรูปเนื้อสัตว์",
+    "StartDate":"2021-06-28",
+    "NewCases":"61",
+    "Total":"235"
+  },
+  {
+    "PROVINCE_TH":"สระบุรี",
+    "PROVINCE_EN":"Saraburi",
+    "DISTRICT_TH":"แก่งคอย",
+    "PlaceOfOutbreak":"ตลาดล้ง",
+    "StartDate":"2021-07-7",
+    "NewCases":"14",
+    "Total":"14"
+  }
+]

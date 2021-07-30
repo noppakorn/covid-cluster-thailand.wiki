@@ -1,0 +1,110 @@
+[
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"กระทุ่มแบน",
+    "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
+    "StartDate":"2021-07-4",
+    "NewCases":"16",
+    "Total":"416"
+  },
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"เมืองสมุทรสาคร",
+    "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง",
+    "StartDate":"2021-07-10",
+    "NewCases":"12",
+    "Total":"89"
+  },
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"กระทุ่มแบน",
+    "PlaceOfOutbreak":"โรงงานยางรถยนต์",
+    "StartDate":"2021-07-13",
+    "NewCases":"9",
+    "Total":"55"
+  },
+  {
+    "PROVINCE_TH":"สมุทรปราการ",
+    "PROVINCE_EN":"Samut Prakan",
+    "DISTRICT_TH":"พระสมุทรเจดีย์",
+    "PlaceOfOutbreak":"โรงงานผลิตเชือก",
+    "StartDate":"2021-07-19",
+    "NewCases":"10",
+    "Total":"10"
+  },
+  {
+    "PROVINCE_TH":"ปทุมธานี",
+    "PROVINCE_EN":"Pathum Thani",
+    "DISTRICT_TH":"คลองหลวง",
+    "PlaceOfOutbreak":"ตลาดไท",
+    "StartDate":"2021-06-14",
+    "NewCases":"6",
+    "Total":"3,309"
+  },
+  {
+    "PROVINCE_TH":"พระนครศรีอยุธยา",
+    "PROVINCE_EN":"Phra Nakhon Si Ayutthaya",
+    "DISTRICT_TH":"อุทัย",
+    "PlaceOfOutbreak":"โรงงานชิ้นส่วนอิเลคทรอนิกส์",
+    "StartDate":"2021-06-26",
+    "NewCases":"17",
+    "Total":"178"
+  },
+  {
+    "PROVINCE_TH":"พระนครศรีอยุธยา",
+    "PROVINCE_EN":"Phra Nakhon Si Ayutthaya",
+    "DISTRICT_TH":"บางปะอิน",
+    "PlaceOfOutbreak":"บริษัทเครื่องประดับ",
+    "StartDate":"2021-07-17",
+    "NewCases":"27",
+    "Total":"38"
+  },
+  {
+    "PROVINCE_TH":"ฉะเชิงเทรา",
+    "PROVINCE_EN":"Chachoengsao",
+    "DISTRICT_TH":"บ้านโพธิ์",
+    "PlaceOfOutbreak":"โรงงานเฟอร์นิเจอร์",
+    "StartDate":"2021-07-18",
+    "NewCases":"17",
+    "Total":"77"
+  },
+  {
+    "PROVINCE_TH":"ลพบุรี",
+    "PROVINCE_EN":"Lop Buri",
+    "DISTRICT_TH":"พัฒนานิคม",
+    "PlaceOfOutbreak":"โรงงานแปรรูปเนื้อสัตว์",
+    "StartDate":"2021-06-28",
+    "NewCases":"20",
+    "Total":"1,172"
+  },
+  {
+    "PROVINCE_TH":"ราชบุรี",
+    "PROVINCE_EN":"Ratchaburi",
+    "DISTRICT_TH":"เมืองราชบุรี",
+    "PlaceOfOutbreak":"ตลาดศรีเมือง",
+    "StartDate":"2021-07-10",
+    "NewCases":"73",
+    "Total":"414"
+  },
+  {
+    "PROVINCE_TH":"สระบุรี",
+    "PROVINCE_EN":"Saraburi",
+    "DISTRICT_TH":"เมืองสระบุรี",
+    "PlaceOfOutbreak":"ตลาดศาลเจ้า",
+    "StartDate":"2021-07-13",
+    "NewCases":"10",
+    "Total":"52"
+  },
+  {
+    "PROVINCE_TH":"พัทลุง",
+    "PROVINCE_EN":"Phatthalung",
+    "DISTRICT_TH":"เมืองพัทลุง",
+    "PlaceOfOutbreak":"โรงงานแปรรูปไก่",
+    "StartDate":"2021-07-18",
+    "NewCases":"47",
+    "Total":"63"
+  }
+]

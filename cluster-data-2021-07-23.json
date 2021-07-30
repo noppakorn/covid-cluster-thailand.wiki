@@ -1,0 +1,128 @@
+[
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"เมืองสมุทรสาคร",
+    "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง 1",
+    "StartDate":"2021-07-10",
+    "NewCases":"13",
+    "Total":"153"
+  },
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"เมืองสมุทรสาคร",
+    "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง 2",
+    "StartDate":"2021-07-10",
+    "NewCases":"12",
+    "Total":"74"
+  },
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"เมืองสมุทรสาคร",
+    "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง 3",
+    "StartDate":"2021-07-22",
+    "NewCases":"20",
+    "Total":"20"
+  },
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"กระทุ่มแบน",
+    "PlaceOfOutbreak":"โรงงานด้าย",
+    "StartDate":"2021-07-22",
+    "NewCases":"126",
+    "Total":"126"
+  },
+  {
+    "PROVINCE_TH":"ระยอง",
+    "PROVINCE_EN":"Rayong",
+    "DISTRICT_TH":"ปลวกแดง",
+    "PlaceOfOutbreak":"บริษัทอุปกรณ์สื่อสาร",
+    "StartDate":"2021-07-21",
+    "NewCases":"13",
+    "Total":"88"
+  },
+  {
+    "PROVINCE_TH":"ระยอง",
+    "PROVINCE_EN":"Rayong",
+    "DISTRICT_TH":"บ้านฉาง",
+    "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
+    "StartDate":"2021-07-22",
+    "NewCases":"26",
+    "Total":"26"
+  },
+  {
+    "PROVINCE_TH":"ระยอง",
+    "PROVINCE_EN":"Rayong",
+    "DISTRICT_TH":"ปลวกแดง",
+    "PlaceOfOutbreak":"บริษัทผลิตภัณฑ์คอมพิวเตอร์",
+    "StartDate":"2021-07-22",
+    "NewCases":"37",
+    "Total":"37"
+  },
+  {
+    "PROVINCE_TH":"ปทุมธานี",
+    "PROVINCE_EN":"Pathum Thani",
+    "DISTRICT_TH":"เมืองปทุมธานี",
+    "PlaceOfOutbreak":"ตลาดพรพัฒน์",
+    "StartDate":"2021-06-25",
+    "NewCases":"9",
+    "Total":"58"
+  },
+  {
+    "PROVINCE_TH":"ปทุมธานี",
+    "PROVINCE_EN":"Pathum Thani",
+    "DISTRICT_TH":"สามโคก",
+    "PlaceOfOutbreak":"คลังห้างสรรพสินค้า",
+    "StartDate":"2021-07-21",
+    "NewCases":"11",
+    "Total":"21"
+  },
+  {
+    "PROVINCE_TH":"พระนครศรีอยุธยา",
+    "PROVINCE_EN":"Phra Nakhon Si Ayutthaya",
+    "DISTRICT_TH":"อุทัย",
+    "PlaceOfOutbreak":"โรงงานชิ้นส่วน\nอิเลคทรอนิกส์",
+    "StartDate":"2021-06-26",
+    "NewCases":"19",
+    "Total":"214"
+  },
+  {
+    "PROVINCE_TH":"พระนครศรีอยุธยา",
+    "PROVINCE_EN":"Phra Nakhon Si Ayutthaya",
+    "DISTRICT_TH":"บางปะอิน",
+    "PlaceOfOutbreak":"บริษัทเครื่องประดับ",
+    "StartDate":"2021-07-17",
+    "NewCases":"13",
+    "Total":"51"
+  },
+  {
+    "PROVINCE_TH":"ฉะเชิงเทรา",
+    "PROVINCE_EN":"Chachoengsao",
+    "DISTRICT_TH":"บางคล้า",
+    "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
+    "StartDate":"2021-07-17",
+    "NewCases":"73",
+    "Total":"227"
+  },
+  {
+    "PROVINCE_TH":"พัทลุง",
+    "PROVINCE_EN":"Phatthalung",
+    "DISTRICT_TH":"เมืองพัทลุง",
+    "PlaceOfOutbreak":"โรงงานแปรรูปไก่",
+    "StartDate":"2021-07-18",
+    "NewCases":"22",
+    "Total":"85"
+  },
+  {
+    "PROVINCE_TH":"สุพรรณบุรี",
+    "PROVINCE_EN":"Suphan Buri",
+    "DISTRICT_TH":"สองพี่น้อง",
+    "PlaceOfOutbreak":"โรงงานแปรรูปไก่",
+    "StartDate":"2021-07-21",
+    "NewCases":"38",
+    "Total":"157"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"กระทุ่มแบน",
+    "PlaceOfOutbreak":"โรงงานยางรถยนต์",
+    "StartDate":"2021-07-13",
+    "NewCases":"62",
+    "Total":"85"
+  },
+  {
+    "PROVINCE_TH":"ชลบุรี",
+    "PROVINCE_EN":"Chon Buri",
+    "DISTRICT_TH":"บ้านบึง",
+    "PlaceOfOutbreak":"โรงงานเฟอร์นิเจอร์",
+    "StartDate":"2021-07-14",
+    "NewCases":"87",
+    "Total":"87"
+  },
+  {
+    "PROVINCE_TH":"ชลบุรี",
+    "PROVINCE_EN":"Chon Buri",
+    "DISTRICT_TH":"บ่อทอง",
+    "PlaceOfOutbreak":"อาหารกระป๋อง",
+    "StartDate":"2021-07-14",
+    "NewCases":"12",
+    "Total":"12"
+  },
+  {
+    "PROVINCE_TH":"ชลบุรี",
+    "PROVINCE_EN":"Chon Buri",
+    "DISTRICT_TH":"สัตหีบ",
+    "PlaceOfOutbreak":"โรงงานหินอ่อน",
+    "StartDate":"2021-07-14",
+    "NewCases":"12",
+    "Total":"12"
+  },
+  {
+    "PROVINCE_TH":"นนทบุรี",
+    "PROVINCE_EN":"Nonthaburi",
+    "DISTRICT_TH":"ปากเกร็ด",
+    "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
+    "StartDate":"2021-07-14",
+    "NewCases":"30",
+    "Total":"30"
+  },
+  {
+    "PROVINCE_TH":"ปทุมธานี",
+    "PROVINCE_EN":"Pathum Thani",
+    "DISTRICT_TH":"คลองหลวง",
+    "PlaceOfOutbreak":"ตลาดไท",
+    "StartDate":"2021-06-14",
+    "NewCases":"43",
+    "Total":"3,241"
+  },
+  {
+    "PROVINCE_TH":"ปทุมธานี",
+    "PROVINCE_EN":"Pathum Thani",
+    "DISTRICT_TH":"ล าลูกกา",
+    "PlaceOfOutbreak":"โรงงานแปรรูปไก่",
+    "StartDate":"2021-07-12",
+    "NewCases":"200",
+    "Total":"324"
+  },
+  {
+    "PROVINCE_TH":"ฉะเชิงเทรา",
+    "PROVINCE_EN":"Chachoengsao",
+    "DISTRICT_TH":"บางคล้า",
+    "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
+    "StartDate":"2021-07-14",
+    "NewCases":"10",
+    "Total":"10"
+  },
+  {
+    "PROVINCE_TH":"12 จังหวัด",
+    "PROVINCE_EN":null,
+    "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต\nนราธิวาส สงขลา สตูล\nกระบี่ พัทลุง พังงา\nสุราษฎร์ธานี \nนครศรีธรรมราช ตรัง",
+    "PlaceOfOutbreak":"มัรกัส ดะวะห์ โรงเรียน\nปอเนาะ",
+    "StartDate":"2021-06-4",
+    "NewCases":"7",
+    "Total":"1,014"
+  },
+  {
+    "PROVINCE_TH":"ลพบุรี",
+    "PROVINCE_EN":"Lop Buri",
+    "DISTRICT_TH":"พัฒนานิคม",
+    "PlaceOfOutbreak":"โรงงานแปรรูปเนื้อสัตว์",
+    "StartDate":"2021-06-28",
+    "NewCases":"37",
+    "Total":"870"
+  },
+  {
+    "PROVINCE_TH":"ตาก",
+    "PROVINCE_EN":"Tak",
+    "DISTRICT_TH":"แม่สอด",
+    "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
+    "StartDate":"2021-07-5",
+    "NewCases":"19",
+    "Total":"147"
+  },
+  {
+    "PROVINCE_TH":"ราชบุรี",
+    "PROVINCE_EN":"Ratchaburi",
+    "DISTRICT_TH":"เมืองราชบุรี",
+    "PlaceOfOutbreak":"ตลาดศรีเมือง",
+    "StartDate":"2021-07-10",
+    "NewCases":"13",
+    "Total":"121"
+  },
+  {
+    "PROVINCE_TH":"พระนครศรีอยุธยา",
+    "PROVINCE_EN":"Phra Nakhon Si Ayutthaya",
+    "DISTRICT_TH":"วังน้อย",
+    "PlaceOfOutbreak":"ตลาดใหญ่วังน้อย",
+    "StartDate":"2021-07-13",
+    "NewCases":"67",
+    "Total":"259"
+  },
+  {
+    "PROVINCE_TH":"ประจวบคีรีขันธ์",
+    "PROVINCE_EN":"Prachuap Khiri Khan",
+    "DISTRICT_TH":"ปราณบุรี",
+    "PlaceOfOutbreak":"ลูกเรือประมง",
+    "StartDate":"2021-07-13",
+    "NewCases":"23",
+    "Total":"23"
+  },
+  {
+    "PROVINCE_TH":"กาญจนบุรี",
+    "PROVINCE_EN":"Kanchanaburi",
+    "DISTRICT_TH":"ท่าม่วง",
+    "PlaceOfOutbreak":"โรงงานยาสูบ",
+    "StartDate":"2021-07-14",
+    "NewCases":"16",
+    "Total":"16"
+  }
+]

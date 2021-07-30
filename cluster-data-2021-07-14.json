@@ -1,0 +1,83 @@
+[
+  {
+    "PROVINCE_TH":"ชลบุรี",
+    "PROVINCE_EN":"Chon Buri",
+    "DISTRICT_TH":"บ้านบึง",
+    "PlaceOfOutbreak":"บริษัทชุบโลหะ",
+    "StartDate":"2021-07-13",
+    "NewCases":"35",
+    "Total":"35"
+  },
+  {
+    "PROVINCE_TH":"ปทุมธานี",
+    "PROVINCE_EN":"Pathum Thani",
+    "DISTRICT_TH":"คลองหลวง",
+    "PlaceOfOutbreak":"ตลาดไท",
+    "StartDate":"2021-06-14",
+    "NewCases":"22",
+    "Total":"3,197"
+  },
+  {
+    "PROVINCE_TH":"ปทุมธานี",
+    "PROVINCE_EN":"Pathum Thani",
+    "DISTRICT_TH":"สามโคก",
+    "PlaceOfOutbreak":"โรงงานอาหาร",
+    "StartDate":"2021-07-13",
+    "NewCases":"66",
+    "Total":"66"
+  },
+  {
+    "PROVINCE_TH":"ฉะเชิงเทรา",
+    "PROVINCE_EN":"Chachoengsao",
+    "DISTRICT_TH":"พนมสารคาม",
+    "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
+    "StartDate":"2021-07-13",
+    "NewCases":"196",
+    "Total":"196"
+  },
+  {
+    "PROVINCE_TH":"ปัตตานี",
+    "PROVINCE_EN":"Pattani",
+    "DISTRICT_TH":"กระจายไป 3\nจังหวัด",
+    "PlaceOfOutbreak":"โรงเรียนสอนศาสนา",
+    "StartDate":"2021-07-12",
+    "NewCases":"8",
+    "Total":"37"
+  },
+  {
+    "PROVINCE_TH":"สมุทรสาคร",
+    "PROVINCE_EN":"Samut Sakhon",
+    "DISTRICT_TH":"กระทุ่มแบน",
+    "PlaceOfOutbreak":"โรงงานยางรถยนต์",
+    "StartDate":"2021-07-13",
+    "NewCases":"23",
+    "Total":"23"
+  },
+  {
+    "PROVINCE_TH":"ประจวบคีรีขันธ์",
+    "PROVINCE_EN":"Prachuap Khiri Khan",
+    "DISTRICT_TH":"หัวหิน",
+    "PlaceOfOutbreak":"โรงงานสัปปะรด",
+    "StartDate":"2021-05-17",
+    "NewCases":"54",
+    "Total":"1,385"
+  },
+  {
+    "PROVINCE_TH":"ลพบุรี",
+    "PROVINCE_EN":"Lop Buri",
+    "DISTRICT_TH":"พัฒนานิคม",
+    "PlaceOfOutbreak":"โรงงานแปรรูปเนื้อสัตว์",
+    "StartDate":"2021-06-28",
+    "NewCases":"29",
+    "Total":"833"
+  },
+  {
+    "PROVINCE_TH":"พระนครศรีอยุธยา",
+    "PROVINCE_EN":"Phra Nakhon Si Ayutthaya",
+    "DISTRICT_TH":"วังน้อย",
+    "PlaceOfOutbreak":"ตลาดใหญ่วังน้อย",
+    "StartDate":"2021-07-13",
+    "NewCases":"54",
+    "Total":"54"
+  }
+]
