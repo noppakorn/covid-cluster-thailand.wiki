@@ -4,7 +4,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"กระทุ่มแบน",
     "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"143",
     "Total":"242"
   },
@@ -13,7 +13,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"กระทุ่มแบน",
     "PlaceOfOutbreak":"โรงงานขนมขบเคี้ยว",
-    "StartDate":"2021-07-8",
+    "StartDate":"2021-07-08",
     "NewCases":"29",
     "Total":"29"
   },
@@ -22,7 +22,7 @@
     "PROVINCE_EN":"Samut Prakan",
     "DISTRICT_TH":"บางพลี",
     "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
-    "StartDate":"2021-07-8",
+    "StartDate":"2021-07-08",
     "NewCases":"35",
     "Total":"35"
   },
@@ -49,7 +49,7 @@
     "PROVINCE_EN":"Phra Nakhon Si Ayutthaya",
     "DISTRICT_TH":"วังน้อย",
     "PlaceOfOutbreak":"ชุมชนหน้า factory land",
-    "StartDate":"2021-07-8",
+    "StartDate":"2021-07-08",
     "NewCases":"177",
     "Total":"177"
   },
@@ -67,7 +67,7 @@
     "PROVINCE_EN":"Chachoengsao",
     "DISTRICT_TH":"พนัสนิคม",
     "PlaceOfOutbreak":"โรงเรียนประจ า \n(นักกีฬาโรงเรียน)",
-    "StartDate":"2021-07-8",
+    "StartDate":"2021-07-08",
     "NewCases":"23",
     "Total":"23"
   },
@@ -76,7 +76,7 @@
     "PROVINCE_EN":null,
     "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต นราธิวาส \nสงขลา สตูล กระบี่ พัทลุง พังงา\nสุราษฎร์ธานี นครศรีธรรมราช\nตรัง",
     "PlaceOfOutbreak":"มัรกัส ดะวะห์ โรงเรียน\nปอเนาะ",
-    "StartDate":"2021-06-4",
+    "StartDate":"2021-06-04",
     "NewCases":"20",
     "Total":"989"
   },
@@ -94,7 +94,7 @@
     "PROVINCE_EN":"Saraburi",
     "DISTRICT_TH":"หนองแค",
     "PlaceOfOutbreak":"บริษัทผลิตชิ้นส่วนโลหะ",
-    "StartDate":"2021-07-8",
+    "StartDate":"2021-07-08",
     "NewCases":"64",
     "Total":"64"
   },
@@ -103,7 +103,7 @@
     "PROVINCE_EN":"Lampang",
     "DISTRICT_TH":"เมืองล าปาง",
     "PlaceOfOutbreak":"โรงเรียนศึกษาสงเคราะห์",
-    "StartDate":"2021-07-8",
+    "StartDate":"2021-07-08",
     "NewCases":"36",
     "Total":"36"
   },
@@ -139,7 +139,7 @@
     "PROVINCE_EN":"Krabi",
     "DISTRICT_TH":"คลองท่อม",
     "PlaceOfOutbreak":"โรงเรียน",
-    "StartDate":"2021-07-3",
+    "StartDate":"2021-07-03",
     "NewCases":"32",
     "Total":"223"
   }

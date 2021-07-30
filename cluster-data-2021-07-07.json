@@ -4,7 +4,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"เมืองสมุทรสาคร",
     "PlaceOfOutbreak":"บริษัทผลิตภัณฑ์พลาสติก",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"34",
     "Total":"64"
   },
@@ -13,7 +13,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"เมืองสมุทรสาคร",
     "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"12",
     "Total":"35"
   },
@@ -22,7 +22,7 @@
     "PROVINCE_EN":"Chon Buri",
     "DISTRICT_TH":"บางละมุง",
     "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
-    "StartDate":"2021-07-5",
+    "StartDate":"2021-07-05",
     "NewCases":"19",
     "Total":"31"
   },
@@ -31,7 +31,7 @@
     "PROVINCE_EN":"Chachoengsao",
     "DISTRICT_TH":"เมืองฉะเชิงเทรา",
     "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
-    "StartDate":"2021-07-5",
+    "StartDate":"2021-07-05",
     "NewCases":"99",
     "Total":"117"
   },
@@ -49,7 +49,7 @@
     "PROVINCE_EN":"Nonthaburi",
     "DISTRICT_TH":"บางบัวทอง",
     "PlaceOfOutbreak":"โรงงานน้ าจิ้ม",
-    "StartDate":"2021-07-6",
+    "StartDate":"2021-07-06",
     "NewCases":"61",
     "Total":"61"
   },
@@ -58,7 +58,7 @@
     "PROVINCE_EN":"Pathum Thani",
     "DISTRICT_TH":"ธัญบุรี",
     "PlaceOfOutbreak":"โรงงานอะลูมิเนียม",
-    "StartDate":"2021-07-5",
+    "StartDate":"2021-07-05",
     "NewCases":"99",
     "Total":"118"
   },
@@ -67,7 +67,7 @@
     "PROVINCE_EN":"Pathum Thani",
     "DISTRICT_TH":"คลองหลวง",
     "PlaceOfOutbreak":"โรงพยาบาลเอกชน",
-    "StartDate":"2021-07-6",
+    "StartDate":"2021-07-06",
     "NewCases":"10",
     "Total":"10"
   },
@@ -85,7 +85,7 @@
     "PROVINCE_EN":null,
     "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต\nนราธิวาส สงขลา สตูล กระบี่\nพัทลุง พังงา สุราษฎร์ธานี\nนครศรีธรรมราช ตรัง",
     "PlaceOfOutbreak":"มัรกัส ดะวะห์ โรงเรียน\nปอเนาะ",
-    "StartDate":"2021-06-4",
+    "StartDate":"2021-06-04",
     "NewCases":"83",
     "Total":"959"
   },
@@ -112,7 +112,7 @@
     "PROVINCE_EN":"Surat Thani",
     "DISTRICT_TH":"เมืองสุราษฎร์ธานี",
     "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"20",
     "Total":"39"
   },
@@ -121,7 +121,7 @@
     "PROVINCE_EN":"Krabi",
     "DISTRICT_TH":"คลองท่อม",
     "PlaceOfOutbreak":"โรงเรียน",
-    "StartDate":"2021-07-3",
+    "StartDate":"2021-07-03",
     "NewCases":"86",
     "Total":"105"
   },
@@ -148,7 +148,7 @@
     "PROVINCE_EN":"Tak",
     "DISTRICT_TH":"แม่สอด",
     "PlaceOfOutbreak":"โรงงานพืชไร่",
-    "StartDate":"2021-07-6",
+    "StartDate":"2021-07-06",
     "NewCases":"33",
     "Total":"33"
   }

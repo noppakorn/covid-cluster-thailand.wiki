@@ -4,7 +4,7 @@
     "PROVINCE_EN":"Samut Prakan",
     "DISTRICT_TH":"เมืองสมุทรปราการ",
     "PlaceOfOutbreak":"โรงงานเฟอร์นิเจอร์",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"21",
     "Total":"22"
   },
@@ -13,7 +13,7 @@
     "PROVINCE_EN":"Nonthaburi",
     "DISTRICT_TH":"ปากเกร็ด",
     "PlaceOfOutbreak":"ตลาดเทศบาล",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"43",
     "Total":"43"
   },
@@ -22,7 +22,7 @@
     "PROVINCE_EN":"Nonthaburi",
     "DISTRICT_TH":"ปากเกร็ด",
     "PlaceOfOutbreak":"ตลาดพิชัย",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"75",
     "Total":"75"
   },
@@ -31,7 +31,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"เมืองสมุทรสาคร",
     "PlaceOfOutbreak":"บริษัทผลิตภัณฑ์พลาสตกิ",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"12",
     "Total":"12"
   },
@@ -40,7 +40,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"กระทุ่มแบน",
     "PlaceOfOutbreak":"โรงงานลูกชิ้น",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"11",
     "Total":"11"
   },
@@ -58,7 +58,7 @@
     "PROVINCE_EN":null,
     "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต\nนราธิวาส สงขลา สตูล\nกระบี่ พัทลุง พังงา\nนครศรีธรรมราช ตรัง \nสุราษฎร์ธานี",
     "PlaceOfOutbreak":"มัรกัส 4 แห่ง และโรงเรียน \nปอเนาะ 5 แห่ง\n(ยะลา ยี่งอ ศรีสาคร กรงปินัง \nบันนังสตา โคกโพธิ์ สุไหงโกลก)",
-    "StartDate":"2021-06-4",
+    "StartDate":"2021-06-04",
     "NewCases":"32",
     "Total":"781"
   },
@@ -67,7 +67,7 @@
     "PROVINCE_EN":"Pattani",
     "DISTRICT_TH":"เมืองปัตตานี",
     "PlaceOfOutbreak":"โรงงานปลากระป๋อง",
-    "StartDate":"2021-06-8",
+    "StartDate":"2021-06-08",
     "NewCases":"64",
     "Total":"572"
   },
@@ -148,7 +148,7 @@
     "PROVINCE_EN":"Surat Thani",
     "DISTRICT_TH":"พุนพิน",
     "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"11",
     "Total":"11"
   },
@@ -157,7 +157,7 @@
     "PROVINCE_EN":"Khon Kaen",
     "DISTRICT_TH":"สีชมพู",
     "PlaceOfOutbreak":"ศูนย์พัฒนาเด็ก",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"45",
     "Total":"45"
   }

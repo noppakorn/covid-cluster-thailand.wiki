@@ -13,7 +13,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"เมืองสมุทรสาคร",
     "PlaceOfOutbreak":"บริษัทผลิตภัณฑ์พลาสติก",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"30",
     "Total":"42"
   },
@@ -22,7 +22,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"เมืองสมุทรสาคร",
     "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"13",
     "Total":"13"
   },
@@ -31,7 +31,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"เมืองสมุทรสาคร",
     "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"14",
     "Total":"14"
   },
@@ -40,7 +40,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"อ้อมน้อย",
     "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"53",
     "Total":"53"
   },
@@ -67,7 +67,7 @@
     "PROVINCE_EN":null,
     "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต\nนราธิวาส สงขลา \nสตูล กระบี่ พัทลุง\nพังงา สุราษฎร์ธานี\nนครศรีธรรมราช ตรัง",
     "PlaceOfOutbreak":"มัรกัส ดะวะห์\nโรงเรียนปอเนาะ",
-    "StartDate":"2021-06-4",
+    "StartDate":"2021-06-04",
     "NewCases":"33",
     "Total":"868"
   },
@@ -76,7 +76,7 @@
     "PROVINCE_EN":"Chon Buri",
     "DISTRICT_TH":"บางละมุง",
     "PlaceOfOutbreak":"โรงงานน้ าแข็ง",
-    "StartDate":"2021-07-2",
+    "StartDate":"2021-07-02",
     "NewCases":"23",
     "Total":"79"
   },
@@ -94,7 +94,7 @@
     "PROVINCE_EN":"Chon Buri",
     "DISTRICT_TH":"ศรีราชา",
     "PlaceOfOutbreak":"บริษัทโลจิสติกส์",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"12",
     "Total":"12"
   },
@@ -103,7 +103,7 @@
     "PROVINCE_EN":"Phra Nakhon Si Ayutthaya",
     "DISTRICT_TH":"วังน้อย",
     "PlaceOfOutbreak":"ตลาดใหญ่วังน้อย",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"181",
     "Total":"181"
   },
@@ -148,7 +148,7 @@
     "PROVINCE_EN":"Tak",
     "DISTRICT_TH":"แม่สอด",
     "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
-    "StartDate":"2021-07-3",
+    "StartDate":"2021-07-03",
     "NewCases":"35",
     "Total":"188"
   },
@@ -157,7 +157,7 @@
     "PROVINCE_EN":"Tak",
     "DISTRICT_TH":"แม่สอด",
     "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"33",
     "Total":"33"
   },
@@ -166,7 +166,7 @@
     "PROVINCE_EN":"Krabi",
     "DISTRICT_TH":"คลองท่อม",
     "PlaceOfOutbreak":"โรงเรียน",
-    "StartDate":"2021-07-3",
+    "StartDate":"2021-07-03",
     "NewCases":"5",
     "Total":"19"
   },
@@ -175,7 +175,7 @@
     "PROVINCE_EN":"Chachoengsao",
     "DISTRICT_TH":"เมือง\nฉะเชิงเทรา",
     "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"18",
     "Total":"18"
   }

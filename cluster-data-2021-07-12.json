@@ -31,7 +31,7 @@
     "PROVINCE_EN":null,
     "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต นราธิวาส\nสงขลา สตูล กระบี่ พัทลุง\nพังงา สุราษฎร์ธานี\nนครศรีธรรมราช ตรัง",
     "PlaceOfOutbreak":"มัรกัส ดะวะห์\nโรงเรียนปอเนาะ",
-    "StartDate":"2021-06-4",
+    "StartDate":"2021-06-04",
     "NewCases":"8",
     "Total":"1,047"
   },
@@ -85,7 +85,7 @@
     "PROVINCE_EN":"Krabi",
     "DISTRICT_TH":"คลองท่อม",
     "PlaceOfOutbreak":"โรงเรียน",
-    "StartDate":"2021-07-3",
+    "StartDate":"2021-07-03",
     "NewCases":"12",
     "Total":"235"
   },

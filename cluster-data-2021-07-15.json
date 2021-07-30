@@ -76,7 +76,7 @@
     "PROVINCE_EN":null,
     "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต\nนราธิวาส สงขลา สตูล\nกระบี่ พัทลุง พังงา\nสุราษฎร์ธานี \nนครศรีธรรมราช ตรัง",
     "PlaceOfOutbreak":"มัรกัส ดะวะห์ โรงเรียน\nปอเนาะ",
-    "StartDate":"2021-06-4",
+    "StartDate":"2021-06-04",
     "NewCases":"7",
     "Total":"1,014"
   },
@@ -94,7 +94,7 @@
     "PROVINCE_EN":"Tak",
     "DISTRICT_TH":"แม่สอด",
     "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
-    "StartDate":"2021-07-5",
+    "StartDate":"2021-07-05",
     "NewCases":"19",
     "Total":"147"
   },

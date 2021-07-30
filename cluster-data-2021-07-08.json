@@ -4,7 +4,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"กระทุ่มแบน",
     "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"146",
     "Total":"199"
   },
@@ -13,7 +13,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"เมืองสมุทรสาคร",
     "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"9",
     "Total":"44"
   },
@@ -22,7 +22,7 @@
     "PROVINCE_EN":"Chon Buri",
     "DISTRICT_TH":"บางละมุง",
     "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
-    "StartDate":"2021-07-5",
+    "StartDate":"2021-07-05",
     "NewCases":"17",
     "Total":"48"
   },
@@ -67,7 +67,7 @@
     "PROVINCE_EN":null,
     "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต นราธิวาส \nสงขลา สตูล กระบี่ พัทลุง พังงา\nสุราษฎร์ธานี นครศรีธรรมราช ตรัง",
     "PlaceOfOutbreak":"มัรกัส ดะวะห์\nโรงเรียนปอเนาะ",
-    "StartDate":"2021-06-4",
+    "StartDate":"2021-06-04",
     "NewCases":"10",
     "Total":"969"
   },
@@ -76,7 +76,7 @@
     "PROVINCE_EN":"Phetchaburi",
     "DISTRICT_TH":"เขาย้อย",
     "PlaceOfOutbreak":"บริษัทชิ้นส่วนยานยนต์",
-    "StartDate":"2021-07-7",
+    "StartDate":"2021-07-07",
     "NewCases":"15",
     "Total":"15"
   },
@@ -85,7 +85,7 @@
     "PROVINCE_EN":"Krabi",
     "DISTRICT_TH":"คลองท่อม",
     "PlaceOfOutbreak":"โรงเรียน",
-    "StartDate":"2021-07-3",
+    "StartDate":"2021-07-03",
     "NewCases":"86",
     "Total":"191"
   },
@@ -103,7 +103,7 @@
     "PROVINCE_EN":"Saraburi",
     "DISTRICT_TH":"แก่งคอย",
     "PlaceOfOutbreak":"ตลาดล้ง",
-    "StartDate":"2021-07-7",
+    "StartDate":"2021-07-07",
     "NewCases":"14",
     "Total":"14"
   }

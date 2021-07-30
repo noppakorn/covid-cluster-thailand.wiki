@@ -13,7 +13,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"กระทุ่มแบน",
     "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"146",
     "Total":"388"
   },
@@ -22,7 +22,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"เมืองสมุทรสาคร",
     "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง",
-    "StartDate":"2021-07-4",
+    "StartDate":"2021-07-04",
     "NewCases":"10",
     "Total":"28"
   },
@@ -31,7 +31,7 @@
     "PROVINCE_EN":"Nonthaburi",
     "DISTRICT_TH":"ไทรน้อย",
     "PlaceOfOutbreak":"บริษัทผลิตเทียน",
-    "StartDate":"2021-07-3",
+    "StartDate":"2021-07-03",
     "NewCases":"17",
     "Total":"45"
   },
@@ -85,7 +85,7 @@
     "PROVINCE_EN":"Phra Nakhon Si Ayutthaya",
     "DISTRICT_TH":"บางปะอิน",
     "PlaceOfOutbreak":"บริษัทผลิตน้ าประปา",
-    "StartDate":"2021-07-9",
+    "StartDate":"2021-07-09",
     "NewCases":"9",
     "Total":"9"
   },
@@ -94,7 +94,7 @@
     "PROVINCE_EN":null,
     "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต\nนราธิวาส สงขลา สตูล กระบี่\nพัทลุง พังงา สุราษฎร์ธานี\nนครศรีธรรมราช ตรัง",
     "PlaceOfOutbreak":"มัรกัส ดะวะห์ โรงเรียนปอเนาะ",
-    "StartDate":"2021-06-4",
+    "StartDate":"2021-06-04",
     "NewCases":"13",
     "Total":"1,002"
   },
@@ -103,7 +103,7 @@
     "PROVINCE_EN":"Nakhon Pathom",
     "DISTRICT_TH":"สามพราน",
     "PlaceOfOutbreak":"ตลาดสมภพ",
-    "StartDate":"2021-07-9",
+    "StartDate":"2021-07-09",
     "NewCases":"31",
     "Total":"31"
   },
@@ -112,7 +112,7 @@
     "PROVINCE_EN":"Nakhon Pathom",
     "DISTRICT_TH":"นครชัยศรี",
     "PlaceOfOutbreak":"โรงงานพลาสติก",
-    "StartDate":"2021-07-9",
+    "StartDate":"2021-07-09",
     "NewCases":"28",
     "Total":"28"
   },
@@ -121,7 +121,7 @@
     "PROVINCE_EN":"Khon Kaen",
     "DISTRICT_TH":"สีชมพู",
     "PlaceOfOutbreak":"ศูนย์พัฒนาเด็ก",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"21",
     "Total":"84"
   },
@@ -130,7 +130,7 @@
     "PROVINCE_EN":"Lampang",
     "DISTRICT_TH":"เมืองล าปาง",
     "PlaceOfOutbreak":"โรงเรียนศึกษาสงเคราะห์",
-    "StartDate":"2021-07-8",
+    "StartDate":"2021-07-08",
     "NewCases":"28",
     "Total":"64"
   },
@@ -139,7 +139,7 @@
     "PROVINCE_EN":"Ratchaburi",
     "DISTRICT_TH":"บ้านโป่ง",
     "PlaceOfOutbreak":"บริษัทอุปกรณ์อิเลคทรอนิกส์",
-    "StartDate":"2021-07-9",
+    "StartDate":"2021-07-09",
     "NewCases":"10",
     "Total":"10"
   },
@@ -157,7 +157,7 @@
     "PROVINCE_EN":"Krabi",
     "DISTRICT_TH":"คลองท่อม",
     "PlaceOfOutbreak":"โรงเรียน",
-    "StartDate":"2021-07-3",
+    "StartDate":"2021-07-03",
     "NewCases":"14",
     "Total":"237"
   }

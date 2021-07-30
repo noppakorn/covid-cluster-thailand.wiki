@@ -13,7 +13,7 @@
     "PROVINCE_EN":"Chon Buri",
     "DISTRICT_TH":"บางละมุง",
     "PlaceOfOutbreak":"โรงงานน้ าแข็ง",
-    "StartDate":"2021-07-2",
+    "StartDate":"2021-07-02",
     "NewCases":"56",
     "Total":"56"
   },
@@ -22,7 +22,7 @@
     "PROVINCE_EN":"Samut Sakhon",
     "DISTRICT_TH":"เมืองสมุทรสาคร",
     "PlaceOfOutbreak":"บริษัทผลิตภัณฑ์พลาสติก",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"18",
     "Total":"30"
   },
@@ -31,7 +31,7 @@
     "PROVINCE_EN":null,
     "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต นราธิวาส \nสงขลา สตูล กระบี่ พัทลุง\nพังงา นครศรีธรรมราช ตรัง \nสุราษฎร์ธานี",
     "PlaceOfOutbreak":"มัรกัส และโรงเรียนปอเนาะ",
-    "StartDate":"2021-06-4",
+    "StartDate":"2021-06-04",
     "NewCases":"14",
     "Total":"795"
   },
@@ -49,7 +49,7 @@
     "PROVINCE_EN":"Nakhon Pathom",
     "DISTRICT_TH":"ก าแพงแสน",
     "PlaceOfOutbreak":"มหาวิทยาลัย",
-    "StartDate":"2021-07-2",
+    "StartDate":"2021-07-02",
     "NewCases":"6",
     "Total":"6"
   },
@@ -58,7 +58,7 @@
     "PROVINCE_EN":"Nakhon Pathom",
     "DISTRICT_TH":"สามพราน",
     "PlaceOfOutbreak":"โรงงานเฟอร์นิเจอร์",
-    "StartDate":"2021-07-2",
+    "StartDate":"2021-07-02",
     "NewCases":"11",
     "Total":"11"
   },
@@ -121,7 +121,7 @@
     "PROVINCE_EN":"Khon Kaen",
     "DISTRICT_TH":"สีชมพู",
     "PlaceOfOutbreak":"ศูนย์พัฒนาเด็ก",
-    "StartDate":"2021-07-1",
+    "StartDate":"2021-07-01",
     "NewCases":"7",
     "Total":"52"
   }
