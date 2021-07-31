@@ -1,92 +1,95 @@
-[
-  {
-    "PROVINCE_TH":"สมุทรสาคร",
-    "PROVINCE_EN":"Samut Sakhon",
-    "DISTRICT_TH":"เมืองสมุทรสาคร",
-    "DISTRICT_EN":"Mueang Samut Sakhon",
-    "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง",
-    "StartDate":"2021-07-04",
-    "NewCases":"12",
-    "Total":"60"
-  },
-  {
-    "PROVINCE_TH":"สมุทรสาคร",
-    "PROVINCE_EN":"Samut Sakhon",
-    "DISTRICT_TH":"เมืองสมุทรสาคร",
-    "DISTRICT_EN":"Mueang Samut Sakhon",
-    "PlaceOfOutbreak":"โรงงานผลิตภัณฑ์จากโลหะ",
-    "StartDate":"2021-07-12",
-    "NewCases":"9",
-    "Total":"9"
-  },
-  {
-    "PROVINCE_TH":"สมุทรสาคร",
-    "PROVINCE_EN":"Samut Sakhon",
-    "DISTRICT_TH":"เมืองสมุทรสาคร",
-    "DISTRICT_EN":"Mueang Samut Sakhon",
-    "PlaceOfOutbreak":"โรงงานผลิตอุปกรณ์ล็อค",
-    "StartDate":"2021-07-12",
-    "NewCases":"8",
-    "Total":"8"
-  },
-  {
-    "PROVINCE_TH":"นนทบุรี",
-    "PROVINCE_EN":"Nonthaburi",
-    "DISTRICT_TH":"บางบัวทอง",
-    "DISTRICT_EN":"Bang Bua Thong",
-    "PlaceOfOutbreak":"คลังห้างซุปเปอร์มาร์เก็ต",
-    "StartDate":"2021-07-12",
-    "NewCases":"312",
-    "Total":"312"
-  },
-  {
-    "PROVINCE_TH":"ชลบุรี",
-    "PROVINCE_EN":"Chon Buri",
-    "DISTRICT_TH":"บ้านบึง",
-    "DISTRICT_EN":"Ban Bueng",
-    "PlaceOfOutbreak":"โรงงานเฟอร์นิเจอร์",
-    "StartDate":"2021-07-12",
-    "NewCases":"14",
-    "Total":"14"
-  },
-  {
-    "PROVINCE_TH":"ปทุมธานี",
-    "PROVINCE_EN":"Pathum Thani",
-    "DISTRICT_TH":"คลองหลวง",
-    "DISTRICT_EN":"Khlong Luang",
-    "PlaceOfOutbreak":"ตลาดไท",
-    "StartDate":"2021-06-14",
-    "NewCases":"9",
-    "Total":"3,175"
-  },
-  {
-    "PROVINCE_TH":"ประจวบคีรีขันธ์",
-    "PROVINCE_EN":"Prachuap Khiri Khan",
-    "DISTRICT_TH":"หัวหิน",
-    "DISTRICT_EN":"Hua Hin",
-    "PlaceOfOutbreak":"โรงงานสัปปะรด",
-    "StartDate":"2021-05-17",
-    "NewCases":"62",
-    "Total":"1,331"
-  },
-  {
-    "PROVINCE_TH":"ลพบุรี",
-    "PROVINCE_EN":"Lop Buri",
-    "DISTRICT_TH":"พัฒนานิคม",
-    "DISTRICT_EN":"Phatthana Nikhom",
-    "PlaceOfOutbreak":"โรงงานแปรรูปเนื้อสัตว์",
-    "StartDate":"2021-06-28",
-    "NewCases":"48",
-    "Total":"804"
-  },
-  {
-    "PROVINCE_TH":"ปัตตานี",
-    "PROVINCE_EN":"Pattani",
-    "DISTRICT_TH":"กระจายไป 3 จังหวัด",
-    "DISTRICT_EN":null,
-    "PlaceOfOutbreak":"โรงเรียนสอนศาสนา",
-    "StartDate":"2021-07-12",
-    "NewCases":"29",
-    "Total":"29"
-  }
-]
+{
+  "UpdatedDate": "<built-in method date of datetime.datetime object at 0x7f8b8e280510>",
+  "ClusterData": [
+    {
+      "PROVINCE_TH": "สมุทรสาคร",
+      "PROVINCE_EN": "Samut Sakhon",
+      "DISTRICT_TH": "เมืองสมุทรสาคร",
+      "DISTRICT_EN": "Mueang Samut Sakhon",
+      "PlaceOfOutbreak": "โรงงานอาหารกระป๋อง",
+      "StartDate": "2021-07-04",
+      "NewCases": 12,
+      "Total": 60
+    },
+    {
+      "PROVINCE_TH": "สมุทรสาคร",
+      "PROVINCE_EN": "Samut Sakhon",
+      "DISTRICT_TH": "เมืองสมุทรสาคร",
+      "DISTRICT_EN": "Mueang Samut Sakhon",
+      "PlaceOfOutbreak": "โรงงานผลิตภัณฑ์จากโลหะ",
+      "StartDate": "2021-07-12",
+      "NewCases": 9,
+      "Total": 9
+    },
+    {
+      "PROVINCE_TH": "สมุทรสาคร",
+      "PROVINCE_EN": "Samut Sakhon",
+      "DISTRICT_TH": "เมืองสมุทรสาคร",
+      "DISTRICT_EN": "Mueang Samut Sakhon",
+      "PlaceOfOutbreak": "โรงงานผลิตอุปกรณ์ล็อค",
+      "StartDate": "2021-07-12",
+      "NewCases": 8,
+      "Total": 8
+    },
+    {
+      "PROVINCE_TH": "นนทบุรี",
+      "PROVINCE_EN": "Nonthaburi",
+      "DISTRICT_TH": "บางบัวทอง",
+      "DISTRICT_EN": "Bang Bua Thong",
+      "PlaceOfOutbreak": "คลังห้างซุปเปอร์มาร์เก็ต",
+      "StartDate": "2021-07-12",
+      "NewCases": 312,
+      "Total": 312
+    },
+    {
+      "PROVINCE_TH": "ชลบุรี",
+      "PROVINCE_EN": "Chon Buri",
+      "DISTRICT_TH": "บ้านบึง",
+      "DISTRICT_EN": "Ban Bueng",
+      "PlaceOfOutbreak": "โรงงานเฟอร์นิเจอร์",
+      "StartDate": "2021-07-12",
+      "NewCases": 14,
+      "Total": 14
+    },
+    {
+      "PROVINCE_TH": "ปทุมธานี",
+      "PROVINCE_EN": "Pathum Thani",
+      "DISTRICT_TH": "คลองหลวง",
+      "DISTRICT_EN": "Khlong Luang",
+      "PlaceOfOutbreak": "ตลาดไท",
+      "StartDate": "2021-06-14",
+      "NewCases": 9,
+      "Total": 3175
+    },
+    {
+      "PROVINCE_TH": "ประจวบคีรีขันธ์",
+      "PROVINCE_EN": "Prachuap Khiri Khan",
+      "DISTRICT_TH": "หัวหิน",
+      "DISTRICT_EN": "Hua Hin",
+      "PlaceOfOutbreak": "โรงงานสัปปะรด",
+      "StartDate": "2021-05-17",
+      "NewCases": 62,
+      "Total": 1331
+    },
+    {
+      "PROVINCE_TH": "ลพบุรี",
+      "PROVINCE_EN": "Lop Buri",
+      "DISTRICT_TH": "พัฒนานิคม",
+      "DISTRICT_EN": "Phatthana Nikhom",
+      "PlaceOfOutbreak": "โรงงานแปรรูปเนื้อสัตว์",
+      "StartDate": "2021-06-28",
+      "NewCases": 48,
+      "Total": 804
+    },
+    {
+      "PROVINCE_TH": "ปัตตานี",
+      "PROVINCE_EN": "Pattani",
+      "DISTRICT_TH": "กระจายไป 3 จังหวัด",
+      "DISTRICT_EN": null,
+      "PlaceOfOutbreak": "โรงเรียนสอนศาสนา",
+      "StartDate": "2021-07-12",
+      "NewCases": 29,
+      "Total": 29
+    }
+  ]
+}

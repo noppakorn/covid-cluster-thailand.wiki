@@ -1,152 +1,155 @@
-[
-  {
-    "PROVINCE_TH":"ปทุมธานี",
-    "PROVINCE_EN":"Pathum Thani",
-    "DISTRICT_TH":"คลองหลวง",
-    "DISTRICT_EN":"Khlong Luang",
-    "PlaceOfOutbreak":"ตลาดไท",
-    "StartDate":"2021-06-14",
-    "NewCases":"281",
-    "Total":"1,436"
-  },
-  {
-    "PROVINCE_TH":"สมุทรสาคร",
-    "PROVINCE_EN":"Samut Sakhon",
-    "DISTRICT_TH":"เมืองสมุทรสาคร",
-    "DISTRICT_EN":"Mueang Samut Sakhon",
-    "PlaceOfOutbreak":"บริษัทผลิตลังกระดาษ",
-    "StartDate":"2021-06-03",
-    "NewCases":"16",
-    "Total":"29"
-  },
-  {
-    "PROVINCE_TH":"สมุทรสาคร",
-    "PROVINCE_EN":"Samut Sakhon",
-    "DISTRICT_TH":"เมืองสมุทรสาคร",
-    "DISTRICT_EN":"Mueang Samut Sakhon",
-    "PlaceOfOutbreak":"บริษัทเครื่องใช้ในครัวเรือน",
-    "StartDate":"2021-07-03",
-    "NewCases":"15",
-    "Total":"15"
-  },
-  {
-    "PROVINCE_TH":"ชลบุรี",
-    "PROVINCE_EN":"Chon Buri",
-    "DISTRICT_TH":"พานทอง",
-    "DISTRICT_EN":"Phan Thong",
-    "PlaceOfOutbreak":"บริษัทพิมพ์บรรจุภัณฑ์",
-    "StartDate":"2021-07-03",
-    "NewCases":"16",
-    "Total":"16"
-  },
-  {
-    "PROVINCE_TH":"นนทบุรี",
-    "PROVINCE_EN":"Nonthaburi",
-    "DISTRICT_TH":"ไทรน้อย",
-    "DISTRICT_EN":"Sai Noi",
-    "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
-    "StartDate":"2021-07-03",
-    "NewCases":"28",
-    "Total":"28"
-  },
-  {
-    "PROVINCE_TH":"สงขลา",
-    "PROVINCE_EN":"Songkhla",
-    "DISTRICT_TH":"7 อำเภอ",
-    "DISTRICT_EN":null,
-    "PlaceOfOutbreak":"โรงงานอาหารทะเลกระป๋อง",
-    "StartDate":"2021-06-21",
-    "NewCases":"35",
-    "Total":"955"
-  },
-  {
-    "PROVINCE_TH":"นครปฐม",
-    "PROVINCE_EN":"Nakhon Pathom",
-    "DISTRICT_TH":"เมืองนครปฐม",
-    "DISTRICT_EN":"Mueang Nakhon Pathom",
-    "PlaceOfOutbreak":"โรงหมู ตำบลลำพยา",
-    "StartDate":"2021-06-18",
-    "NewCases":"23",
-    "Total":"39"
-  },
-  {
-    "PROVINCE_TH":"12 จังหวัด",
-    "PROVINCE_EN":null,
-    "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต นราธิวาส สงขลา สตูล กระบี่ พัทลุง พังงา สุราษฎร์ธานี นครศรีธรรมราช ตรัง",
-    "DISTRICT_EN":null,
-    "PlaceOfOutbreak":"มัรกัส ดะวะห์ โรงเรียนปอเนาะ",
-    "StartDate":"2021-06-04",
-    "NewCases":"40",
-    "Total":"835"
-  },
-  {
-    "PROVINCE_TH":"ประจวบคีรีขันธ์",
-    "PROVINCE_EN":"Prachuap Khiri Khan",
-    "DISTRICT_TH":"หัวหิน",
-    "DISTRICT_EN":"Hua Hin",
-    "PlaceOfOutbreak":"โรงงานสับปะรด",
-    "StartDate":"2021-05-17",
-    "NewCases":"13",
-    "Total":"803"
-  },
-  {
-    "PROVINCE_TH":"สระบุรี",
-    "PROVINCE_EN":"Saraburi",
-    "DISTRICT_TH":"หนองแค",
-    "DISTRICT_EN":"Nong Khae",
-    "PlaceOfOutbreak":"บริษัทผลิตชิ้นส่วนคอมพิวเตอร์",
-    "StartDate":"2021-06-27",
-    "NewCases":"32",
-    "Total":"346"
-  },
-  {
-    "PROVINCE_TH":"ลพบุรี",
-    "PROVINCE_EN":"Lop Buri",
-    "DISTRICT_TH":"เมืองลพบุรี",
-    "DISTRICT_EN":"Mueang Lop Buri",
-    "PlaceOfOutbreak":"โรงงานผลิตจอโทรศัพท์",
-    "StartDate":"2021-06-25",
-    "NewCases":"25",
-    "Total":"48"
-  },
-  {
-    "PROVINCE_TH":"ลพบุรี",
-    "PROVINCE_EN":"Lop Buri",
-    "DISTRICT_TH":"พัฒนานิคม",
-    "DISTRICT_EN":"Phatthana Nikhom",
-    "PlaceOfOutbreak":"โรงงานแปรรูปเนื้อสัตว์",
-    "StartDate":"2021-06-28",
-    "NewCases":"32",
-    "Total":"51"
-  },
-  {
-    "PROVINCE_TH":"สระแก้ว",
-    "PROVINCE_EN":"Sa Kaeo",
-    "DISTRICT_TH":"วังน้ำเย็น",
-    "DISTRICT_EN":"Wang Nam Yen",
-    "PlaceOfOutbreak":"วิทยาลัยเทคนิค",
-    "StartDate":"2021-06-30",
-    "NewCases":"9",
-    "Total":"30"
-  },
-  {
-    "PROVINCE_TH":"ตาก",
-    "PROVINCE_EN":"Tak",
-    "DISTRICT_TH":"แม่สอด",
-    "DISTRICT_EN":"Mae Sot",
-    "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
-    "StartDate":"2021-07-03",
-    "NewCases":"153",
-    "Total":"153"
-  },
-  {
-    "PROVINCE_TH":"กระบี่",
-    "PROVINCE_EN":"Krabi",
-    "DISTRICT_TH":"คลองท่อม",
-    "DISTRICT_EN":"Khlong Thom",
-    "PlaceOfOutbreak":"โรงเรียน",
-    "StartDate":"2021-07-03",
-    "NewCases":"14",
-    "Total":"14"
-  }
-]
+{
+  "UpdatedDate": "<built-in method date of datetime.datetime object at 0x7f8b8e212d80>",
+  "ClusterData": [
+    {
+      "PROVINCE_TH": "ปทุมธานี",
+      "PROVINCE_EN": "Pathum Thani",
+      "DISTRICT_TH": "คลองหลวง",
+      "DISTRICT_EN": "Khlong Luang",
+      "PlaceOfOutbreak": "ตลาดไท",
+      "StartDate": "2021-06-14",
+      "NewCases": 281,
+      "Total": 1436
+    },
+    {
+      "PROVINCE_TH": "สมุทรสาคร",
+      "PROVINCE_EN": "Samut Sakhon",
+      "DISTRICT_TH": "เมืองสมุทรสาคร",
+      "DISTRICT_EN": "Mueang Samut Sakhon",
+      "PlaceOfOutbreak": "บริษัทผลิตลังกระดาษ",
+      "StartDate": "2021-06-03",
+      "NewCases": 16,
+      "Total": 29
+    },
+    {
+      "PROVINCE_TH": "สมุทรสาคร",
+      "PROVINCE_EN": "Samut Sakhon",
+      "DISTRICT_TH": "เมืองสมุทรสาคร",
+      "DISTRICT_EN": "Mueang Samut Sakhon",
+      "PlaceOfOutbreak": "บริษัทเครื่องใช้ในครัวเรือน",
+      "StartDate": "2021-07-03",
+      "NewCases": 15,
+      "Total": 15
+    },
+    {
+      "PROVINCE_TH": "ชลบุรี",
+      "PROVINCE_EN": "Chon Buri",
+      "DISTRICT_TH": "พานทอง",
+      "DISTRICT_EN": "Phan Thong",
+      "PlaceOfOutbreak": "บริษัทพิมพ์บรรจุภัณฑ์",
+      "StartDate": "2021-07-03",
+      "NewCases": 16,
+      "Total": 16
+    },
+    {
+      "PROVINCE_TH": "นนทบุรี",
+      "PROVINCE_EN": "Nonthaburi",
+      "DISTRICT_TH": "ไทรน้อย",
+      "DISTRICT_EN": "Sai Noi",
+      "PlaceOfOutbreak": "แคมป์ก่อสร้าง",
+      "StartDate": "2021-07-03",
+      "NewCases": 28,
+      "Total": 28
+    },
+    {
+      "PROVINCE_TH": "สงขลา",
+      "PROVINCE_EN": "Songkhla",
+      "DISTRICT_TH": "7 อำเภอ",
+      "DISTRICT_EN": null,
+      "PlaceOfOutbreak": "โรงงานอาหารทะเลกระป๋อง",
+      "StartDate": "2021-06-21",
+      "NewCases": 35,
+      "Total": 955
+    },
+    {
+      "PROVINCE_TH": "นครปฐม",
+      "PROVINCE_EN": "Nakhon Pathom",
+      "DISTRICT_TH": "เมืองนครปฐม",
+      "DISTRICT_EN": "Mueang Nakhon Pathom",
+      "PlaceOfOutbreak": "โรงหมู ตำบลลำพยา",
+      "StartDate": "2021-06-18",
+      "NewCases": 23,
+      "Total": 39
+    },
+    {
+      "PROVINCE_TH": "12 จังหวัด",
+      "PROVINCE_EN": null,
+      "DISTRICT_TH": "ยะลา ปัตตานี ภูเก็ต นราธิวาส สงขลา สตูล กระบี่ พัทลุง พังงา สุราษฎร์ธานี นครศรีธรรมราช ตรัง",
+      "DISTRICT_EN": null,
+      "PlaceOfOutbreak": "มัรกัส ดะวะห์ โรงเรียนปอเนาะ",
+      "StartDate": "2021-06-04",
+      "NewCases": 40,
+      "Total": 835
+    },
+    {
+      "PROVINCE_TH": "ประจวบคีรีขันธ์",
+      "PROVINCE_EN": "Prachuap Khiri Khan",
+      "DISTRICT_TH": "หัวหิน",
+      "DISTRICT_EN": "Hua Hin",
+      "PlaceOfOutbreak": "โรงงานสับปะรด",
+      "StartDate": "2021-05-17",
+      "NewCases": 13,
+      "Total": 803
+    },
+    {
+      "PROVINCE_TH": "สระบุรี",
+      "PROVINCE_EN": "Saraburi",
+      "DISTRICT_TH": "หนองแค",
+      "DISTRICT_EN": "Nong Khae",
+      "PlaceOfOutbreak": "บริษัทผลิตชิ้นส่วนคอมพิวเตอร์",
+      "StartDate": "2021-06-27",
+      "NewCases": 32,
+      "Total": 346
+    },
+    {
+      "PROVINCE_TH": "ลพบุรี",
+      "PROVINCE_EN": "Lop Buri",
+      "DISTRICT_TH": "เมืองลพบุรี",
+      "DISTRICT_EN": "Mueang Lop Buri",
+      "PlaceOfOutbreak": "โรงงานผลิตจอโทรศัพท์",
+      "StartDate": "2021-06-25",
+      "NewCases": 25,
+      "Total": 48
+    },
+    {
+      "PROVINCE_TH": "ลพบุรี",
+      "PROVINCE_EN": "Lop Buri",
+      "DISTRICT_TH": "พัฒนานิคม",
+      "DISTRICT_EN": "Phatthana Nikhom",
+      "PlaceOfOutbreak": "โรงงานแปรรูปเนื้อสัตว์",
+      "StartDate": "2021-06-28",
+      "NewCases": 32,
+      "Total": 51
+    },
+    {
+      "PROVINCE_TH": "สระแก้ว",
+      "PROVINCE_EN": "Sa Kaeo",
+      "DISTRICT_TH": "วังน้ำเย็น",
+      "DISTRICT_EN": "Wang Nam Yen",
+      "PlaceOfOutbreak": "วิทยาลัยเทคนิค",
+      "StartDate": "2021-06-30",
+      "NewCases": 9,
+      "Total": 30
+    },
+    {
+      "PROVINCE_TH": "ตาก",
+      "PROVINCE_EN": "Tak",
+      "DISTRICT_TH": "แม่สอด",
+      "DISTRICT_EN": "Mae Sot",
+      "PlaceOfOutbreak": "โรงงานเสื้อผ้า",
+      "StartDate": "2021-07-03",
+      "NewCases": 153,
+      "Total": 153
+    },
+    {
+      "PROVINCE_TH": "กระบี่",
+      "PROVINCE_EN": "Krabi",
+      "DISTRICT_TH": "คลองท่อม",
+      "DISTRICT_EN": "Khlong Thom",
+      "PlaceOfOutbreak": "โรงเรียน",
+      "StartDate": "2021-07-03",
+      "NewCases": 14,
+      "Total": 14
+    }
+  ]
+}

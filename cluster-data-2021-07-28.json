@@ -1,192 +1,195 @@
-[
-  {
-    "PROVINCE_TH":"สมุทรสาคร",
-    "PROVINCE_EN":"Samut Sakhon",
-    "DISTRICT_TH":"เมืองสมุทรสาคร",
-    "DISTRICT_EN":"Mueang Samut Sakhon",
-    "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง 1",
-    "StartDate":"2021-07-10",
-    "NewCases":"35",
-    "Total":"223"
-  },
-  {
-    "PROVINCE_TH":"สมุทรสาคร",
-    "PROVINCE_EN":"Samut Sakhon",
-    "DISTRICT_TH":"เมืองสมุทรสาคร",
-    "DISTRICT_EN":"Mueang Samut Sakhon",
-    "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง 2",
-    "StartDate":"2021-07-10",
-    "NewCases":"14",
-    "Total":"148"
-  },
-  {
-    "PROVINCE_TH":"สมุทรสาคร",
-    "PROVINCE_EN":"Samut Sakhon",
-    "DISTRICT_TH":"เมืองสมุทรสาคร",
-    "DISTRICT_EN":"Mueang Samut Sakhon",
-    "PlaceOfOutbreak":"โรงงานอาหารกระป๋อง 3",
-    "StartDate":"2021-07-22",
-    "NewCases":"29",
-    "Total":"77"
-  },
-  {
-    "PROVINCE_TH":"ชลบุรี",
-    "PROVINCE_EN":"Chon Buri",
-    "DISTRICT_TH":"พนัสนิคม",
-    "DISTRICT_EN":"Phanat Nikhom",
-    "PlaceOfOutbreak":"โรงงานอาหารสัตว์",
-    "StartDate":"2021-07-20",
-    "NewCases":"31",
-    "Total":"45"
-  },
-  {
-    "PROVINCE_TH":"ชลบุรี",
-    "PROVINCE_EN":"Chon Buri",
-    "DISTRICT_TH":"ศรีราชา",
-    "DISTRICT_EN":"Si Racha",
-    "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
-    "StartDate":"2021-07-27",
-    "NewCases":"67",
-    "Total":"67"
-  },
-  {
-    "PROVINCE_TH":"ชลบุรี",
-    "PROVINCE_EN":"Chon Buri",
-    "DISTRICT_TH":"ศรีราชา",
-    "DISTRICT_EN":"Si Racha",
-    "PlaceOfOutbreak":"บริษัทอุปกรณ์ยานยนต์",
-    "StartDate":"2021-07-27",
-    "NewCases":"61",
-    "Total":"61"
-  },
-  {
-    "PROVINCE_TH":"ชลบุรี",
-    "PROVINCE_EN":"Chon Buri",
-    "DISTRICT_TH":"หนองใหญ่",
-    "DISTRICT_EN":"Nong Yai",
-    "PlaceOfOutbreak":"แคมป์ก่อสร้าง",
-    "StartDate":"2021-07-27",
-    "NewCases":"14",
-    "Total":"14"
-  },
-  {
-    "PROVINCE_TH":"กาญจนบุรี",
-    "PROVINCE_EN":"Kanchanaburi",
-    "DISTRICT_TH":"ท่ามะกา",
-    "DISTRICT_EN":"Tha Maka",
-    "PlaceOfOutbreak":"โรงงานผลไม้แปรรูป",
-    "StartDate":"2021-07-15",
-    "NewCases":"116",
-    "Total":"340"
-  },
-  {
-    "PROVINCE_TH":"กาญจนบุรี",
-    "PROVINCE_EN":"Kanchanaburi",
-    "DISTRICT_TH":"ท่ามะกา",
-    "DISTRICT_EN":"Tha Maka",
-    "PlaceOfOutbreak":"ชุมชน ตำบลแสนตอ",
-    "StartDate":"2021-07-27",
-    "NewCases":"428",
-    "Total":"428"
-  },
-  {
-    "PROVINCE_TH":"ปทุมธานี",
-    "PROVINCE_EN":"Pathum Thani",
-    "DISTRICT_TH":"ลำลูกกา",
-    "DISTRICT_EN":"Lam Luk Ka",
-    "PlaceOfOutbreak":"โรงงานเสาเข็ม",
-    "StartDate":"2021-07-27",
-    "NewCases":"8",
-    "Total":"8"
-  },
-  {
-    "PROVINCE_TH":"สุพรรณบุรี",
-    "PROVINCE_EN":"Suphan Buri",
-    "DISTRICT_TH":"สองพี่น้อง",
-    "DISTRICT_EN":"Song Phi Nong",
-    "PlaceOfOutbreak":"โรงงานแปรรูปไก่ 1",
-    "StartDate":"2021-07-21",
-    "NewCases":"19",
-    "Total":"294"
-  },
-  {
-    "PROVINCE_TH":"สุพรรณบุรี",
-    "PROVINCE_EN":"Suphan Buri",
-    "DISTRICT_TH":"สองพี่น้อง",
-    "DISTRICT_EN":"Song Phi Nong",
-    "PlaceOfOutbreak":"โรงงานแปรรูปไก่ 2",
-    "StartDate":"2021-07-27",
-    "NewCases":"59",
-    "Total":"59"
-  },
-  {
-    "PROVINCE_TH":"ระยอง",
-    "PROVINCE_EN":"Rayong",
-    "DISTRICT_TH":"แกลง",
-    "DISTRICT_EN":"Klaeng",
-    "PlaceOfOutbreak":"ตลาดสิริบาลพัฒนา",
-    "StartDate":"2021-07-20",
-    "NewCases":"18",
-    "Total":"30"
-  },
-  {
-    "PROVINCE_TH":"ลพบุรี",
-    "PROVINCE_EN":"Lop Buri",
-    "DISTRICT_TH":"เมืองลพบุรี",
-    "DISTRICT_EN":"Mueang Lop Buri",
-    "PlaceOfOutbreak":"บริษัทผลิตหน้าจอโทรศัพท์",
-    "StartDate":"2021-06-25",
-    "NewCases":"13",
-    "Total":"199"
-  },
-  {
-    "PROVINCE_TH":"ลพบุรี",
-    "PROVINCE_EN":"Lop Buri",
-    "DISTRICT_TH":"พัฒนานิคม",
-    "DISTRICT_EN":"Phatthana Nikhom",
-    "PlaceOfOutbreak":"โรงงานแปรรูปไก่",
-    "StartDate":"2021-07-18",
-    "NewCases":"23",
-    "Total":"77"
-  },
-  {
-    "PROVINCE_TH":"ลพบุรี",
-    "PROVINCE_EN":"Lop Buri",
-    "DISTRICT_TH":"เมืองลพบุรี",
-    "DISTRICT_EN":"Mueang Lop Buri",
-    "PlaceOfOutbreak":"บริษัทอุปกรณ์อิเลคทรอนิกส์",
-    "StartDate":"2021-07-16",
-    "NewCases":"17",
-    "Total":"103"
-  },
-  {
-    "PROVINCE_TH":"สระบุรี",
-    "PROVINCE_EN":"Saraburi",
-    "DISTRICT_TH":"พระพุทธบาท",
-    "DISTRICT_EN":"Phra Phutthabat",
-    "PlaceOfOutbreak":"โรงงานแปรรูปไก่",
-    "StartDate":"2021-07-17",
-    "NewCases":"32",
-    "Total":"208"
-  },
-  {
-    "PROVINCE_TH":"ราชบุรี",
-    "PROVINCE_EN":"Ratchaburi",
-    "DISTRICT_TH":"เมืองราชบุรี",
-    "DISTRICT_EN":"Mueang Ratchaburi",
-    "PlaceOfOutbreak":"โรงงานแปรรูปไก่",
-    "StartDate":"2021-07-27",
-    "NewCases":"27",
-    "Total":"27"
-  },
-  {
-    "PROVINCE_TH":"ราชบุรี",
-    "PROVINCE_EN":"Ratchaburi",
-    "DISTRICT_TH":"สวนผึ้ง",
-    "DISTRICT_EN":"Suan Phueng",
-    "PlaceOfOutbreak":"รีสอร์ท",
-    "StartDate":"2021-07-27",
-    "NewCases":"22",
-    "Total":"22"
-  }
-]
+{
+  "UpdatedDate": "<built-in method date of datetime.datetime object at 0x7f8b9ba9ab40>",
+  "ClusterData": [
+    {
+      "PROVINCE_TH": "สมุทรสาคร",
+      "PROVINCE_EN": "Samut Sakhon",
+      "DISTRICT_TH": "เมืองสมุทรสาคร",
+      "DISTRICT_EN": "Mueang Samut Sakhon",
+      "PlaceOfOutbreak": "โรงงานอาหารกระป๋อง 1",
+      "StartDate": "2021-07-10",
+      "NewCases": 35,
+      "Total": 223
+    },
+    {
+      "PROVINCE_TH": "สมุทรสาคร",
+      "PROVINCE_EN": "Samut Sakhon",
+      "DISTRICT_TH": "เมืองสมุทรสาคร",
+      "DISTRICT_EN": "Mueang Samut Sakhon",
+      "PlaceOfOutbreak": "โรงงานอาหารกระป๋อง 2",
+      "StartDate": "2021-07-10",
+      "NewCases": 14,
+      "Total": 148
+    },
+    {
+      "PROVINCE_TH": "สมุทรสาคร",
+      "PROVINCE_EN": "Samut Sakhon",
+      "DISTRICT_TH": "เมืองสมุทรสาคร",
+      "DISTRICT_EN": "Mueang Samut Sakhon",
+      "PlaceOfOutbreak": "โรงงานอาหารกระป๋อง 3",
+      "StartDate": "2021-07-22",
+      "NewCases": 29,
+      "Total": 77
+    },
+    {
+      "PROVINCE_TH": "ชลบุรี",
+      "PROVINCE_EN": "Chon Buri",
+      "DISTRICT_TH": "พนัสนิคม",
+      "DISTRICT_EN": "Phanat Nikhom",
+      "PlaceOfOutbreak": "โรงงานอาหารสัตว์",
+      "StartDate": "2021-07-20",
+      "NewCases": 31,
+      "Total": 45
+    },
+    {
+      "PROVINCE_TH": "ชลบุรี",
+      "PROVINCE_EN": "Chon Buri",
+      "DISTRICT_TH": "ศรีราชา",
+      "DISTRICT_EN": "Si Racha",
+      "PlaceOfOutbreak": "แคมป์ก่อสร้าง",
+      "StartDate": "2021-07-27",
+      "NewCases": 67,
+      "Total": 67
+    },
+    {
+      "PROVINCE_TH": "ชลบุรี",
+      "PROVINCE_EN": "Chon Buri",
+      "DISTRICT_TH": "ศรีราชา",
+      "DISTRICT_EN": "Si Racha",
+      "PlaceOfOutbreak": "บริษัทอุปกรณ์ยานยนต์",
+      "StartDate": "2021-07-27",
+      "NewCases": 61,
+      "Total": 61
+    },
+    {
+      "PROVINCE_TH": "ชลบุรี",
+      "PROVINCE_EN": "Chon Buri",
+      "DISTRICT_TH": "หนองใหญ่",
+      "DISTRICT_EN": "Nong Yai",
+      "PlaceOfOutbreak": "แคมป์ก่อสร้าง",
+      "StartDate": "2021-07-27",
+      "NewCases": 14,
+      "Total": 14
+    },
+    {
+      "PROVINCE_TH": "กาญจนบุรี",
+      "PROVINCE_EN": "Kanchanaburi",
+      "DISTRICT_TH": "ท่ามะกา",
+      "DISTRICT_EN": "Tha Maka",
+      "PlaceOfOutbreak": "โรงงานผลไม้แปรรูป",
+      "StartDate": "2021-07-15",
+      "NewCases": 116,
+      "Total": 340
+    },
+    {
+      "PROVINCE_TH": "กาญจนบุรี",
+      "PROVINCE_EN": "Kanchanaburi",
+      "DISTRICT_TH": "ท่ามะกา",
+      "DISTRICT_EN": "Tha Maka",
+      "PlaceOfOutbreak": "ชุมชน ตำบลแสนตอ",
+      "StartDate": "2021-07-27",
+      "NewCases": 428,
+      "Total": 428
+    },
+    {
+      "PROVINCE_TH": "ปทุมธานี",
+      "PROVINCE_EN": "Pathum Thani",
+      "DISTRICT_TH": "ลำลูกกา",
+      "DISTRICT_EN": "Lam Luk Ka",
+      "PlaceOfOutbreak": "โรงงานเสาเข็ม",
+      "StartDate": "2021-07-27",
+      "NewCases": 8,
+      "Total": 8
+    },
+    {
+      "PROVINCE_TH": "สุพรรณบุรี",
+      "PROVINCE_EN": "Suphan Buri",
+      "DISTRICT_TH": "สองพี่น้อง",
+      "DISTRICT_EN": "Song Phi Nong",
+      "PlaceOfOutbreak": "โรงงานแปรรูปไก่ 1",
+      "StartDate": "2021-07-21",
+      "NewCases": 19,
+      "Total": 294
+    },
+    {
+      "PROVINCE_TH": "สุพรรณบุรี",
+      "PROVINCE_EN": "Suphan Buri",
+      "DISTRICT_TH": "สองพี่น้อง",
+      "DISTRICT_EN": "Song Phi Nong",
+      "PlaceOfOutbreak": "โรงงานแปรรูปไก่ 2",
+      "StartDate": "2021-07-27",
+      "NewCases": 59,
+      "Total": 59
+    },
+    {
+      "PROVINCE_TH": "ระยอง",
+      "PROVINCE_EN": "Rayong",
+      "DISTRICT_TH": "แกลง",
+      "DISTRICT_EN": "Klaeng",
+      "PlaceOfOutbreak": "ตลาดสิริบาลพัฒนา",
+      "StartDate": "2021-07-20",
+      "NewCases": 18,
+      "Total": 30
+    },
+    {
+      "PROVINCE_TH": "ลพบุรี",
+      "PROVINCE_EN": "Lop Buri",
+      "DISTRICT_TH": "เมืองลพบุรี",
+      "DISTRICT_EN": "Mueang Lop Buri",
+      "PlaceOfOutbreak": "บริษัทผลิตหน้าจอโทรศัพท์",
+      "StartDate": "2021-06-25",
+      "NewCases": 13,
+      "Total": 199
+    },
+    {
+      "PROVINCE_TH": "ลพบุรี",
+      "PROVINCE_EN": "Lop Buri",
+      "DISTRICT_TH": "พัฒนานิคม",
+      "DISTRICT_EN": "Phatthana Nikhom",
+      "PlaceOfOutbreak": "โรงงานแปรรูปไก่",
+      "StartDate": "2021-07-18",
+      "NewCases": 23,
+      "Total": 77
+    },
+    {
+      "PROVINCE_TH": "ลพบุรี",
+      "PROVINCE_EN": "Lop Buri",
+      "DISTRICT_TH": "เมืองลพบุรี",
+      "DISTRICT_EN": "Mueang Lop Buri",
+      "PlaceOfOutbreak": "บริษัทอุปกรณ์อิเลคทรอนิกส์",
+      "StartDate": "2021-07-16",
+      "NewCases": 17,
+      "Total": 103
+    },
+    {
+      "PROVINCE_TH": "สระบุรี",
+      "PROVINCE_EN": "Saraburi",
+      "DISTRICT_TH": "พระพุทธบาท",
+      "DISTRICT_EN": "Phra Phutthabat",
+      "PlaceOfOutbreak": "โรงงานแปรรูปไก่",
+      "StartDate": "2021-07-17",
+      "NewCases": 32,
+      "Total": 208
+    },
+    {
+      "PROVINCE_TH": "ราชบุรี",
+      "PROVINCE_EN": "Ratchaburi",
+      "DISTRICT_TH": "เมืองราชบุรี",
+      "DISTRICT_EN": "Mueang Ratchaburi",
+      "PlaceOfOutbreak": "โรงงานแปรรูปไก่",
+      "StartDate": "2021-07-27",
+      "NewCases": 27,
+      "Total": 27
+    },
+    {
+      "PROVINCE_TH": "ราชบุรี",
+      "PROVINCE_EN": "Ratchaburi",
+      "DISTRICT_TH": "สวนผึ้ง",
+      "DISTRICT_EN": "Suan Phueng",
+      "PlaceOfOutbreak": "รีสอร์ท",
+      "StartDate": "2021-07-27",
+      "NewCases": 22,
+      "Total": 22
+    }
+  ]
+}

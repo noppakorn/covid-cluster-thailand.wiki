@@ -1,132 +1,135 @@
-[
-  {
-    "PROVINCE_TH":"ปทุมธานี",
-    "PROVINCE_EN":"Pathum Thani",
-    "DISTRICT_TH":"คลองหลวง",
-    "DISTRICT_EN":"Khlong Luang",
-    "PlaceOfOutbreak":"ตลาดไท",
-    "StartDate":"2021-06-14",
-    "NewCases":"185",
-    "Total":"703"
-  },
-  {
-    "PROVINCE_TH":"สมุทรสาคร",
-    "PROVINCE_EN":"Samut Sakhon",
-    "DISTRICT_TH":"กระทุ่มแบน",
-    "DISTRICT_EN":"Krathum Baen",
-    "PlaceOfOutbreak":"โรงงานเสื้อผ้า",
-    "StartDate":"2021-06-21",
-    "NewCases":"6",
-    "Total":"64"
-  },
-  {
-    "PROVINCE_TH":"สงขลา",
-    "PROVINCE_EN":"Songkhla",
-    "DISTRICT_TH":"7 อำเภอ",
-    "DISTRICT_EN":null,
-    "PlaceOfOutbreak":"โรงงานอาหารทะเลกระป๋อง",
-    "StartDate":"2021-06-21",
-    "NewCases":"40",
-    "Total":"567"
-  },
-  {
-    "PROVINCE_TH":"ชลบุรี",
-    "PROVINCE_EN":"Chon Buri",
-    "DISTRICT_TH":"เมืองชลบุรี",
-    "DISTRICT_EN":"Mueang Chon Buri",
-    "PlaceOfOutbreak":"ตลาดใหม่และชุมชนซอยราช ประสิทธิ์",
-    "StartDate":"2021-05-15",
-    "NewCases":"9",
-    "Total":"747"
-  },
-  {
-    "PROVINCE_TH":"ชลบุรี",
-    "PROVINCE_EN":"Chon Buri",
-    "DISTRICT_TH":"ศรีราชา",
-    "DISTRICT_EN":"Si Racha",
-    "PlaceOfOutbreak":"แคมป์ก่อสร้าง 2 แห่ง เขาคันทรง",
-    "StartDate":"2021-06-14",
-    "NewCases":"10",
-    "Total":"414"
-  },
-  {
-    "PROVINCE_TH":"นครปฐม",
-    "PROVINCE_EN":"Nakhon Pathom",
-    "DISTRICT_TH":"ดอนตูม",
-    "DISTRICT_EN":"Don Tum",
-    "PlaceOfOutbreak":"โรงงานไก่",
-    "StartDate":"2021-06-30",
-    "NewCases":"104",
-    "Total":"104"
-  },
-  {
-    "PROVINCE_TH":"12 จังหวัด",
-    "PROVINCE_EN":null,
-    "DISTRICT_TH":"ยะลา ปัตตานี ภูเก็ต นราธิวาส  สงขลา สตูล กระบี่ พัทลุง พังงา  นครศรีธรรมราช ตรัง สุราษฎร์ธานี",
-    "DISTRICT_EN":null,
-    "PlaceOfOutbreak":"มัรกัส 4 แห่ง และ โรงเรียน ปอเนาะ 5 แห่ง (ยะลายี่งอ ศรีสาคร กรงปินัง บันนังสตา โคกโพธิ์ สุไหงโก-ลก)",
-    "StartDate":"2021-06-04",
-    "NewCases":"60",
-    "Total":"749"
-  },
-  {
-    "PROVINCE_TH":"สระบุรี",
-    "PROVINCE_EN":"Saraburi",
-    "DISTRICT_TH":"หนองแค",
-    "DISTRICT_EN":"Nong Khae",
-    "PlaceOfOutbreak":"บริษัทผลิตชิ้นส่วนคอมพิวเตอร์",
-    "StartDate":"2021-06-27",
-    "NewCases":"66",
-    "Total":"241"
-  },
-  {
-    "PROVINCE_TH":"พระนครศรีอยุธยา",
-    "PROVINCE_EN":"Phra Nakhon Si Ayutthaya",
-    "DISTRICT_TH":"บางปะอิน",
-    "DISTRICT_EN":"Bang Pa-In",
-    "PlaceOfOutbreak":"บริษัทผลิตแผงวงจรไฟฟ้า",
-    "StartDate":"2021-06-28",
-    "NewCases":"10",
-    "Total":"30"
-  },
-  {
-    "PROVINCE_TH":"สระแก้ว",
-    "PROVINCE_EN":"Sa Kaeo",
-    "DISTRICT_TH":"วังน้ำเย็น",
-    "DISTRICT_EN":"Wang Nam Yen",
-    "PlaceOfOutbreak":"วิทยาลัยเทคนิค",
-    "StartDate":"2021-06-30",
-    "NewCases":"11",
-    "Total":"11"
-  },
-  {
-    "PROVINCE_TH":"ระนอง",
-    "PROVINCE_EN":"Ranong",
-    "DISTRICT_TH":"เมืองระนอง",
-    "DISTRICT_EN":"Mueang Ranong",
-    "PlaceOfOutbreak":"แพปลา",
-    "StartDate":"2021-04-11",
-    "NewCases":"6",
-    "Total":"1,161"
-  },
-  {
-    "PROVINCE_TH":"ประจวบคีรีขันธ์",
-    "PROVINCE_EN":"Prachuap Khiri Khan",
-    "DISTRICT_TH":"หัวหิน",
-    "DISTRICT_EN":"Hua Hin",
-    "PlaceOfOutbreak":"โรงงานสับปะรด",
-    "StartDate":"2021-05-17",
-    "NewCases":"34",
-    "Total":"780"
-  },
-  {
-    "PROVINCE_TH":"สุราษฎร์ธานี",
-    "PROVINCE_EN":"Surat Thani",
-    "DISTRICT_TH":"เมืองสุราษฎร์ธาน",
-    "DISTRICT_EN":"Mueang Surat Thani",
-    "PlaceOfOutbreak":"ศูนย์ฝึกอบรมตำรวจ",
-    "StartDate":"2021-06-25",
-    "NewCases":"12",
-    "Total":"34"
-  }
-]
+{
+  "UpdatedDate": "<built-in method date of datetime.datetime object at 0x7f8b8e212c30>",
+  "ClusterData": [
+    {
+      "PROVINCE_TH": "ปทุมธานี",
+      "PROVINCE_EN": "Pathum Thani",
+      "DISTRICT_TH": "คลองหลวง",
+      "DISTRICT_EN": "Khlong Luang",
+      "PlaceOfOutbreak": "ตลาดไท",
+      "StartDate": "2021-06-14",
+      "NewCases": 185,
+      "Total": 703
+    },
+    {
+      "PROVINCE_TH": "สมุทรสาคร",
+      "PROVINCE_EN": "Samut Sakhon",
+      "DISTRICT_TH": "กระทุ่มแบน",
+      "DISTRICT_EN": "Krathum Baen",
+      "PlaceOfOutbreak": "โรงงานเสื้อผ้า",
+      "StartDate": "2021-06-21",
+      "NewCases": 6,
+      "Total": 64
+    },
+    {
+      "PROVINCE_TH": "สงขลา",
+      "PROVINCE_EN": "Songkhla",
+      "DISTRICT_TH": "7 อำเภอ",
+      "DISTRICT_EN": null,
+      "PlaceOfOutbreak": "โรงงานอาหารทะเลกระป๋อง",
+      "StartDate": "2021-06-21",
+      "NewCases": 40,
+      "Total": 567
+    },
+    {
+      "PROVINCE_TH": "ชลบุรี",
+      "PROVINCE_EN": "Chon Buri",
+      "DISTRICT_TH": "เมืองชลบุรี",
+      "DISTRICT_EN": "Mueang Chon Buri",
+      "PlaceOfOutbreak": "ตลาดใหม่และชุมชนซอยราช ประสิทธิ์",
+      "StartDate": "2021-05-15",
+      "NewCases": 9,
+      "Total": 747
+    },
+    {
+      "PROVINCE_TH": "ชลบุรี",
+      "PROVINCE_EN": "Chon Buri",
+      "DISTRICT_TH": "ศรีราชา",
+      "DISTRICT_EN": "Si Racha",
+      "PlaceOfOutbreak": "แคมป์ก่อสร้าง 2 แห่ง เขาคันทรง",
+      "StartDate": "2021-06-14",
+      "NewCases": 10,
+      "Total": 414
+    },
+    {
+      "PROVINCE_TH": "นครปฐม",
+      "PROVINCE_EN": "Nakhon Pathom",
+      "DISTRICT_TH": "ดอนตูม",
+      "DISTRICT_EN": "Don Tum",
+      "PlaceOfOutbreak": "โรงงานไก่",
+      "StartDate": "2021-06-30",
+      "NewCases": 104,
+      "Total": 104
+    },
+    {
+      "PROVINCE_TH": "12 จังหวัด",
+      "PROVINCE_EN": null,
+      "DISTRICT_TH": "ยะลา ปัตตานี ภูเก็ต นราธิวาส  สงขลา สตูล กระบี่ พัทลุง พังงา  นครศรีธรรมราช ตรัง สุราษฎร์ธานี",
+      "DISTRICT_EN": null,
+      "PlaceOfOutbreak": "มัรกัส 4 แห่ง และ โรงเรียน ปอเนาะ 5 แห่ง (ยะลายี่งอ ศรีสาคร กรงปินัง บันนังสตา โคกโพธิ์ สุไหงโก-ลก)",
+      "StartDate": "2021-06-04",
+      "NewCases": 60,
+      "Total": 749
+    },
+    {
+      "PROVINCE_TH": "สระบุรี",
+      "PROVINCE_EN": "Saraburi",
+      "DISTRICT_TH": "หนองแค",
+      "DISTRICT_EN": "Nong Khae",
+      "PlaceOfOutbreak": "บริษัทผลิตชิ้นส่วนคอมพิวเตอร์",
+      "StartDate": "2021-06-27",
+      "NewCases": 66,
+      "Total": 241
+    },
+    {
+      "PROVINCE_TH": "พระนครศรีอยุธยา",
+      "PROVINCE_EN": "Phra Nakhon Si Ayutthaya",
+      "DISTRICT_TH": "บางปะอิน",
+      "DISTRICT_EN": "Bang Pa-In",
+      "PlaceOfOutbreak": "บริษัทผลิตแผงวงจรไฟฟ้า",
+      "StartDate": "2021-06-28",
+      "NewCases": 10,
+      "Total": 30
+    },
+    {
+      "PROVINCE_TH": "สระแก้ว",
+      "PROVINCE_EN": "Sa Kaeo",
+      "DISTRICT_TH": "วังน้ำเย็น",
+      "DISTRICT_EN": "Wang Nam Yen",
+      "PlaceOfOutbreak": "วิทยาลัยเทคนิค",
+      "StartDate": "2021-06-30",
+      "NewCases": 11,
+      "Total": 11
+    },
+    {
+      "PROVINCE_TH": "ระนอง",
+      "PROVINCE_EN": "Ranong",
+      "DISTRICT_TH": "เมืองระนอง",
+      "DISTRICT_EN": "Mueang Ranong",
+      "PlaceOfOutbreak": "แพปลา",
+      "StartDate": "2021-04-11",
+      "NewCases": 6,
+      "Total": 1161
+    },
+    {
+      "PROVINCE_TH": "ประจวบคีรีขันธ์",
+      "PROVINCE_EN": "Prachuap Khiri Khan",
+      "DISTRICT_TH": "หัวหิน",
+      "DISTRICT_EN": "Hua Hin",
+      "PlaceOfOutbreak": "โรงงานสับปะรด",
+      "StartDate": "2021-05-17",
+      "NewCases": 34,
+      "Total": 780
+    },
+    {
+      "PROVINCE_TH": "สุราษฎร์ธานี",
+      "PROVINCE_EN": "Surat Thani",
+      "DISTRICT_TH": "เมืองสุราษฎร์ธาน",
+      "DISTRICT_EN": "Mueang Surat Thani",
+      "PlaceOfOutbreak": "ศูนย์ฝึกอบรมตำรวจ",
+      "StartDate": "2021-06-25",
+      "NewCases": 12,
+      "Total": 34
+    }
+  ]
+}
