@@ -1,0 +1,155 @@
+{
+  "updated_date": "2021-08-06",
+  "cluster_data": [
+    {
+      "province_th": "สมุทรสาคร",
+      "province_en": "Samut Sakhon",
+      "district_th": "เมืองสมุทรสาคร",
+      "district_en": "Mueang Samut Sakhon",
+      "place_of_outbreak": "โรงงานอาหารกระป๋อง",
+      "start_date": "2021-07-22",
+      "new_cases": 56,
+      "total": 230
+    },
+    {
+      "province_th": "สมุทรสาคร",
+      "province_en": "Samut Sakhon",
+      "district_th": "เมืองสมุทรสาคร",
+      "district_en": "Mueang Samut Sakhon",
+      "place_of_outbreak": "บริษัทผลิตเหล็กหล่อ",
+      "start_date": "2021-08-05",
+      "new_cases": 16,
+      "total": 16
+    },
+    {
+      "province_th": "ชลบุรี",
+      "province_en": "Chon Buri",
+      "district_th": "ศรีราชา",
+      "district_en": "Si Racha",
+      "place_of_outbreak": "บริษัทลวดสายไฟ",
+      "start_date": "2021-08-04",
+      "new_cases": 43,
+      "total": 61
+    },
+    {
+      "province_th": "ชลบุรี",
+      "province_en": "Chon Buri",
+      "district_th": "เมืองชลบุรี",
+      "district_en": "Mueang Chon Buri",
+      "place_of_outbreak": "โรงงานยางในรถ",
+      "start_date": "2021-08-05",
+      "new_cases": 17,
+      "total": 17
+    },
+    {
+      "province_th": "ปทุมธานี",
+      "province_en": "Pathum Thani",
+      "district_th": "เมืองปทุมธานี",
+      "district_en": "Mueang Pathum Thani",
+      "place_of_outbreak": "ตลาดพรพัฒน์",
+      "start_date": "2021-06-25",
+      "new_cases": 5,
+      "total": 101
+    },
+    {
+      "province_th": "ปทุมธานี",
+      "province_en": "Pathum Thani",
+      "district_th": "คลองหลวง",
+      "district_en": "Khlong Luang",
+      "place_of_outbreak": "บริษัทชิ้นส่วนอิเลคทรอนิกส์",
+      "start_date": "2021-07-29",
+      "new_cases": 8,
+      "total": 76
+    },
+    {
+      "province_th": "สระบุรี",
+      "province_en": "Saraburi",
+      "district_th": "พระพุทธบาท",
+      "district_en": "Phra Phutthabat",
+      "place_of_outbreak": "โรงงานแปรรูปไก่",
+      "start_date": "2021-07-17",
+      "new_cases": 13,
+      "total": 292
+    },
+    {
+      "province_th": "พระนครศรีอยุธยา",
+      "province_en": "Phra Nakhon Si Ayutthaya",
+      "district_th": "อุทัย",
+      "district_en": "Uthai",
+      "place_of_outbreak": "บริษัทชิ้นส่วนอิเลคทรอนิกส์",
+      "start_date": "2021-06-26",
+      "new_cases": 15,
+      "total": 359
+    },
+    {
+      "province_th": "พระนครศรีอยุธยา",
+      "province_en": "Phra Nakhon Si Ayutthaya",
+      "district_th": "วังน้อย",
+      "district_en": "Wang Noi",
+      "place_of_outbreak": "คลังสินค้า",
+      "start_date": "2021-07-22",
+      "new_cases": 11,
+      "total": 88
+    },
+    {
+      "province_th": "ระยอง",
+      "province_en": "Rayong",
+      "district_th": "ปลวกแดง",
+      "district_en": "Pluak Daeng",
+      "place_of_outbreak": "บริษัทก่อสร้าง",
+      "start_date": "2021-08-05",
+      "new_cases": 15,
+      "total": 15
+    },
+    {
+      "province_th": "ลพบุรี",
+      "province_en": "Lop Buri",
+      "district_th": "เมืองลพบุรี",
+      "district_en": "Mueang Lop Buri",
+      "place_of_outbreak": "บริษัทหน้าจอโทรศัพท์",
+      "start_date": "2021-06-25",
+      "new_cases": 21,
+      "total": 274
+    },
+    {
+      "province_th": "มหาสารคาม",
+      "province_en": "Maha Sarakham",
+      "district_th": "โกสุมพิสัย",
+      "district_en": "Kosum Phisai",
+      "place_of_outbreak": "ตลาดศรีเมืองทอง",
+      "start_date": "2021-07-31",
+      "new_cases": 18,
+      "total": 186
+    },
+    {
+      "province_th": "ราชบุรี",
+      "province_en": "Ratchaburi",
+      "district_th": "เมืองราชบุรี",
+      "district_en": "Mueang Ratchaburi",
+      "place_of_outbreak": "บริษัทพืชสวน",
+      "start_date": "2021-08-05",
+      "new_cases": 40,
+      "total": 40
+    },
+    {
+      "province_th": "ประจวบคีรีขันธ์",
+      "province_en": "Prachuap Khiri Khan",
+      "district_th": "สามร้อยยอด",
+      "district_en": "Sam Roi Yot",
+      "place_of_outbreak": "โรงงานสับปะรดกระป๋อง",
+      "start_date": "2021-08-05",
+      "new_cases": 64,
+      "total": 64
+    },
+    {
+      "province_th": "สระแก้ว",
+      "province_en": "Sa Kaeo",
+      "district_th": "อรัญประเทศ",
+      "district_en": "Aranyaprathet",
+      "place_of_outbreak": "ตลาดโรงเกลือ",
+      "start_date": "2021-07-26",
+      "new_cases": 26,
+      "total": 339
+    }
+  ]
+}
