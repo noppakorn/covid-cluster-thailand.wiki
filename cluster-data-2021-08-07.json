@@ -1,0 +1,165 @@
+{
+  "updated_date": "2021-08-07",
+  "cluster_data": [
+    {
+      "province_th": "สมุทรปราการ",
+      "province_en": "Samut Prakan",
+      "district_th": "เมืองสมุทรปราการ",
+      "district_en": "Mueang Samut Prakan",
+      "place_of_outbreak": "บริษัทของใช้ในบ้าน",
+      "start_date": "2021-08-06",
+      "new_cases": 18,
+      "total": 18
+    },
+    {
+      "province_th": "สมุทรปราการ",
+      "province_en": "Samut Prakan",
+      "district_th": "บางพลี",
+      "district_en": "Bang Phli",
+      "place_of_outbreak": "บริษัทอาหารแช่แข็ง",
+      "start_date": "2021-08-06",
+      "new_cases": 11,
+      "total": 11
+    },
+    {
+      "province_th": "ชลบุรี",
+      "province_en": "Chon Buri",
+      "district_th": "ศรีราชา",
+      "district_en": "Si Racha",
+      "place_of_outbreak": "บริษัทลวดสายไฟ",
+      "start_date": "2021-08-04",
+      "new_cases": 10,
+      "total": 71
+    },
+    {
+      "province_th": "ชลบุรี",
+      "province_en": "Chon Buri",
+      "district_th": "ศรีราชา",
+      "district_en": "Si Racha",
+      "place_of_outbreak": "บริษัทยานยนต์",
+      "start_date": "2021-08-03",
+      "new_cases": 15,
+      "total": 40
+    },
+    {
+      "province_th": "ชลบุรี",
+      "province_en": "Chon Buri",
+      "district_th": "บ้านบึง",
+      "district_en": "Ban Bueng",
+      "place_of_outbreak": "โรงงานพ่นสี",
+      "start_date": "2021-08-06",
+      "new_cases": 19,
+      "total": 19
+    },
+    {
+      "province_th": "สมุทรสาคร",
+      "province_en": "Samut Sakhon",
+      "district_th": "เมืองสมุทรสาคร",
+      "district_en": "Mueang Samut Sakhon",
+      "place_of_outbreak": "โรงงานอาหารกระป๋อง",
+      "start_date": "2021-07-10",
+      "new_cases": 17,
+      "total": 322
+    },
+    {
+      "province_th": "นครปฐม",
+      "province_en": "Nakhon Pathom",
+      "district_th": "บางเลน",
+      "district_en": "Bang Len",
+      "place_of_outbreak": "บริษัทยางรถยนต์",
+      "start_date": "2021-07-30",
+      "new_cases": 28,
+      "total": 138
+    },
+    {
+      "province_th": "นครปฐม",
+      "province_en": "Nakhon Pathom",
+      "district_th": "บางเลน",
+      "district_en": "Bang Len",
+      "place_of_outbreak": "บริษัทผลิตภัณฑ์อาหาร",
+      "start_date": "2021-08-06",
+      "new_cases": 14,
+      "total": 14
+    },
+    {
+      "province_th": "นนทบุรี",
+      "province_en": "Nonthaburi",
+      "district_th": "เมืองนนทบุรี",
+      "district_en": "Mueang Nonthaburi",
+      "place_of_outbreak": "โรงงานเสื้อผ้า",
+      "start_date": "2021-08-06",
+      "new_cases": 9,
+      "total": 9
+    },
+    {
+      "province_th": "ปทุมธานี",
+      "province_en": "Pathum Thani",
+      "district_th": "คลองหลวง",
+      "district_en": "Khlong Luang",
+      "place_of_outbreak": "บริษัทชิ้นส่วนอิเลคทรอนิกส์",
+      "start_date": "2021-07-29",
+      "new_cases": 6,
+      "total": 82
+    },
+    {
+      "province_th": "พระนครศรีอยุธยา",
+      "province_en": "Phra Nakhon Si Ayutthaya",
+      "district_th": "อุทัย",
+      "district_en": "Uthai",
+      "place_of_outbreak": "บริษัทชิ้นส่วนอิเลคทรอนิกส์",
+      "start_date": "2021-06-26",
+      "new_cases": 9,
+      "total": 368
+    },
+    {
+      "province_th": "มหาสารคาม",
+      "province_en": "Maha Sarakham",
+      "district_th": "โกสุมพิสัย",
+      "district_en": "Kosum Phisai",
+      "place_of_outbreak": "ตลาดเทศบาล",
+      "start_date": "2021-07-31",
+      "new_cases": 13,
+      "total": 199
+    },
+    {
+      "province_th": "สงขลา",
+      "province_en": "Songkhla",
+      "district_th": "5 อำเภอ",
+      "district_en": null,
+      "place_of_outbreak": "โรงงานห้องเย็น",
+      "start_date": "2021-06-23",
+      "new_cases": 15,
+      "total": 224
+    },
+    {
+      "province_th": "ลพบุรี",
+      "province_en": "Lop Buri",
+      "district_th": "เมืองลพบุรี",
+      "district_en": "Mueang Lop Buri",
+      "place_of_outbreak": "บริษัทหน้าจอโทรศัพท์",
+      "start_date": "2021-06-25",
+      "new_cases": 13,
+      "total": 287
+    },
+    {
+      "province_th": "สุราษฎร์ธานี",
+      "province_en": "Surat Thani",
+      "district_th": "เกาะสมุย",
+      "district_en": "Ko Samui",
+      "place_of_outbreak": "สถานบันเทิง",
+      "start_date": "2021-07-29",
+      "new_cases": 8,
+      "total": 98
+    },
+    {
+      "province_th": "ภูเก็ต",
+      "province_en": "Phuket",
+      "district_th": "เมืองภูเก็ต",
+      "district_en": "Mueang Phuket",
+      "place_of_outbreak": "แพปลา",
+      "start_date": "2021-08-04",
+      "new_cases": 18,
+      "total": 36
+    }
+  ]
+}
