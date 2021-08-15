@@ -1,0 +1,175 @@
+{
+  "updated_date": "2021-08-15",
+  "cluster_data": [
+    {
+      "province_th": "สมุทรสาคร",
+      "province_en": "Samut Sakhon",
+      "district_th": "เมืองสมุทรสาคร",
+      "district_en": "Mueang Samut Sakhon",
+      "place_of_outbreak": "โรงงานเซรามิก",
+      "start_date": "2021-08-09",
+      "new_cases": 10,
+      "total": 52
+    },
+    {
+      "province_th": "สมุทรสาคร",
+      "province_en": "Samut Sakhon",
+      "district_th": "เมืองสมุทรสาคร",
+      "district_en": "Mueang Samut Sakhon",
+      "place_of_outbreak": "บริษัทผลิตภัณฑ์กระดาษ",
+      "start_date": "2021-08-11",
+      "new_cases": 12,
+      "total": 23
+    },
+    {
+      "province_th": "สมุทรสาคร",
+      "province_en": "Samut Sakhon",
+      "district_th": "เมืองสมุทรสาคร",
+      "district_en": "Mueang Samut Sakhon",
+      "place_of_outbreak": "โรงงานเหล็ก",
+      "start_date": "2021-08-14",
+      "new_cases": 20,
+      "total": 20
+    },
+    {
+      "province_th": "สมุทรสาคร",
+      "province_en": "Samut Sakhon",
+      "district_th": "เมืองสมุทรสาคร",
+      "district_en": "Mueang Samut Sakhon",
+      "place_of_outbreak": "บริษัทอาหารสัตว์",
+      "start_date": "2021-08-14",
+      "new_cases": 15,
+      "total": 15
+    },
+    {
+      "province_th": "สมุทรสาคร",
+      "province_en": "Samut Sakhon",
+      "district_th": "เมืองสมุทรสาคร",
+      "district_en": "Mueang Samut Sakhon",
+      "place_of_outbreak": "บริษัทอาหารทะเล",
+      "start_date": "2021-08-14",
+      "new_cases": 17,
+      "total": 17
+    },
+    {
+      "province_th": "สมุทรสาคร",
+      "province_en": "Samut Sakhon",
+      "district_th": "เมืองสมุทรสาคร",
+      "district_en": "Mueang Samut Sakhon",
+      "place_of_outbreak": "บริษัทระบบไฟฟ้า",
+      "start_date": "2021-08-14",
+      "new_cases": 19,
+      "total": 19
+    },
+    {
+      "province_th": "สมุทรสาคร",
+      "province_en": "Samut Sakhon",
+      "district_th": "กระทุ่มแบน",
+      "district_en": "Krathum Baen",
+      "place_of_outbreak": "โรงงานผลิตภัณฑ์อาหาร",
+      "start_date": "2021-08-14",
+      "new_cases": 32,
+      "total": 32
+    },
+    {
+      "province_th": "นนทบุรี",
+      "province_en": "Nonthaburi",
+      "district_th": "เมืองนนทบุรี",
+      "district_en": "Mueang Nonthaburi",
+      "place_of_outbreak": "แคมป์ก่อสร้าง",
+      "start_date": "2021-08-14",
+      "new_cases": 26,
+      "total": 26
+    },
+    {
+      "province_th": "พระนครศรีอยุธยา",
+      "province_en": "Phra Nakhon Si Ayutthaya",
+      "district_th": "วังน้อย",
+      "district_en": "Wang Noi",
+      "place_of_outbreak": "บริษัทขนส่ง",
+      "start_date": "2021-07-22",
+      "new_cases": 10,
+      "total": 139
+    },
+    {
+      "province_th": "พระนครศรีอยุธยา",
+      "province_en": "Phra Nakhon Si Ayutthaya",
+      "district_th": "อุทัย",
+      "district_en": "Uthai",
+      "place_of_outbreak": "บริษัทแม่พิมพ์โลหะ",
+      "start_date": "2021-08-14",
+      "new_cases": 19,
+      "total": 19
+    },
+    {
+      "province_th": "พระนครศรีอยุธยา",
+      "province_en": "Phra Nakhon Si Ayutthaya",
+      "district_th": "อุทัย",
+      "district_en": "Uthai",
+      "place_of_outbreak": "บริษัทชิ้นส่วนอิเลคทรอนิกส์",
+      "start_date": "2021-08-14",
+      "new_cases": 22,
+      "total": 22
+    },
+    {
+      "province_th": "ราชบุรี",
+      "province_en": "Ratchaburi",
+      "district_th": "บ้านโป่ง",
+      "district_en": "Ban Pong",
+      "place_of_outbreak": "โรงงานไก่",
+      "start_date": "2021-08-14",
+      "new_cases": 17,
+      "total": 17
+    },
+    {
+      "province_th": "กาญจนบุรี",
+      "province_en": "Kanchanaburi",
+      "district_th": "ท่ามะกา",
+      "district_en": "Tha Maka",
+      "place_of_outbreak": "โรงงานไก่",
+      "start_date": "2021-08-03",
+      "new_cases": 56,
+      "total": 275
+    },
+    {
+      "province_th": "สระแก้ว",
+      "province_en": "Sa Kaeo",
+      "district_th": "อรัญประเทศ",
+      "district_en": "Aranyaprathet",
+      "place_of_outbreak": "ตลาดโรงเกลือ",
+      "start_date": "2021-07-19",
+      "new_cases": 29,
+      "total": 467
+    },
+    {
+      "province_th": "ลพบุรี",
+      "province_en": "Lop Buri",
+      "district_th": "เมืองลพบุรี",
+      "district_en": "Mueang Lop Buri",
+      "place_of_outbreak": "บริษัทหน้าจอโทรศัพท์",
+      "start_date": "2021-06-25",
+      "new_cases": 15,
+      "total": 369
+    },
+    {
+      "province_th": "ปราจีนบุรี",
+      "province_en": "Prachin Buri",
+      "district_th": "กบินทร์บุรี",
+      "district_en": "Kabin Buri",
+      "place_of_outbreak": "โรงงานเหล็ก",
+      "start_date": "2021-08-14",
+      "new_cases": 16,
+      "total": 16
+    },
+    {
+      "province_th": "จันทบุรี",
+      "province_en": "Chanthaburi",
+      "district_th": "ท่าใหม่",
+      "district_en": "Tha Mai",
+      "place_of_outbreak": "ล้งผลไม้",
+      "start_date": "2021-08-13",
+      "new_cases": 9,
+      "total": 34
+    }
+  ]
+}
